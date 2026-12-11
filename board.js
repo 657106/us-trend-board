@@ -78,6 +78,15 @@ function makeCard(row, position) {
   likes.textContent = Number.isFinite(row.likes) ? "♡ " + compact(row.likes) : "♡ —";
   likes.title = Number.isFinite(row.likes) ? "点赞 " + number.format(row.likes) : "点赞数暂无";
   likes.setAttribute("aria-label", likes.title);
+  const publication = card.querySelector(".video-date");
+  if (row.publishedDate) {
+    const date = publication.querySelector("time");
+    date.dateTime = row.publishedDate;
+    date.textContent = row.publishedDate;
+    publication.title = "作品发布日期（香港时间）";
+  } else {
+    publication.hidden = true;
+  }
   addMetric(card, "views", row.views);
   addMetric(card, "sales", row.sales);
   addMetric(card, "gmv", row.gmv);
