@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f6fa">
+  <meta name="description" content="浏览 CreatOK 美区带货爆款，按商品类目查找视频、播放量、销量和 GMV。">
+  <title>美区带货爆款库 · 爆款趋势</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="board.js" type="module"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="./"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>爆款趋势</a>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="hero" aria-labelledby="board-title">
+      <div class="hero-copy">
+        <p class="market"><span class="market-badge">US</span> TikTok Shop 美国站</p>
+        <h1 id="board-title">美区带货爆款库</h1>
+        <p class="date-range"><time id="published-window">—</time> <span>香港时间 · 作品发布窗口</span></p>
+      </div>
+      <dl class="summary" aria-label="收录作品合计">
+        <div><dt>总播放量</dt><dd id="total-views">—</dd></div>
+        <div><dt>总销量</dt><dd id="total-sales">—</dd></div>
+        <div><dt>总 GMV</dt><dd id="total-gmv">—</dd></div>
+      </dl>
+    </section>
+
+    <section class="category-panel" aria-labelledby="category-title">
+      <h2 id="category-title">商品类目</h2>
+      <div class="categories" id="categories" role="group" aria-labelledby="category-title"></div>
+    </section>
+
+    <section class="results" aria-labelledby="results-title">
+      <div class="toolbar">
+        <div class="list-heading">
+          <h2 id="results-title">热门视频</h2>
+          <p id="results-count" aria-live="polite">正在加载</p>
+        </div>
+        <div class="controls">
+          <label class="search">
+            <span class="search-icon" aria-hidden="true"></span>
+            <span class="sr-only">搜索作品或作者</span>
+            <input type="search" id="search" placeholder="搜索作品或作者" autocomplete="off">
+          </label>
+          <div class="sort" role="group" aria-label="排序指标">
+            <button type="button" data-sort="views" aria-pressed="true">播放量</button>
+            <button type="button" data-sort="sales" aria-pressed="false">销量</button>
+            <button type="button" data-sort="gmv" aria-pressed="false">GMV</button>
+          </div>
+        </div>
+      </div>
+      <div id="cards" class="cards"></div>
+      <p id="empty" class="state" hidden>没有匹配的视频，试试其他关键词。</p>
+      <p id="failure" class="state" hidden>榜单加载失败。请刷新网页重试。</p>
+      <nav id="pagination" class="pagination" aria-label="视频分页" hidden>
+        <button type="button" id="prev-page">上一页</button>
+        <span id="page-label" aria-live="polite"></span>
+        <button type="button" id="next-page">下一页</button>
+      </nav>
+      <noscript><p class="state">请启用 JavaScript 查看榜单。</p></noscript>
+    </section>
+
+    <footer class="site-footer">
+      <span>来源 CreatOK Research · <time id="snapshot-date">—</time></span>
+      <span>播放量、销量和 GMV 为收录作品累计值 · GMV 以美元计</span>
+    </footer>
+  </main>
+
+  <template id="card">
+    <article class="card">
+      <a class="cover" target="_blank" rel="noopener noreferrer">
+        <img width="300" height="400" alt="" decoding="async" hidden>
+        <span class="thumb-fallback" hidden>在 TikTok 查看原片</span>
+        <span class="rank"></span>
+        <span class="duration"></span>
+        <span class="likes"></span>
+        <span class="play" aria-hidden="true"></span>
+      </a>
+      <div class="card-body">
+        <p class="card-category"></p>
+        <h3></h3>
+        <p class="creator"></p>
+        <dl class="metrics">
+          <div><dt>播放量</dt><dd class="views"></dd></div>
+          <div><dt>销量</dt><dd class="sales"></dd></div>
+          <div><dt>GMV</dt><dd class="gmv"></dd></div>
+        </dl>
+        <a class="original" target="_blank" rel="noopener noreferrer">TikTok 原视频</a>
+      </div>
+    </article>
+  </template>
+</body>
+</html>
