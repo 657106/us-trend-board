@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f6f6fa">
   <meta name="description" content="浏览 CreatOK 美区带货爆款，按商品类目查找视频、播放量、销量和 GMV。">
-  <title>美区带货爆款库 · 爆款趋势</title>
+  <title>带货爆款库 · 爆款趋势</title>
   <link rel="stylesheet" href="styles.css">
   <script src="board.js" type="module"></script>
 </head>
@@ -20,8 +20,8 @@
     <section class="hero" aria-labelledby="board-title">
       <div class="hero-copy">
         <p class="market"><span class="market-badge">US</span> TikTok Shop 美国站</p>
-        <h1 id="board-title">美区带货爆款库</h1>
-        <p class="date-range"><time id="published-window">—</time> <span>香港时间 · 作品发布窗口</span> <time id="snapshot-date"></time></p>
+        <h1 id="board-title">带货爆款库</h1>
+        <p class="date-range"><time id="published-window">—</time> <span>香港时间 · 累计作品发布范围</span> <time id="snapshot-date"></time></p>
       </div>
       <dl class="summary" aria-label="收录作品合计">
         <div><dt>总播放量</dt><dd id="total-views">—</dd></div>
@@ -32,7 +32,16 @@
 
     <section class="category-panel" aria-labelledby="category-title">
       <h2 id="category-title">商品类目</h2>
-      <div class="categories" id="categories" role="group" aria-labelledby="category-title"></div>
+      <div class="trend-filters" id="trend-filters">
+        <label>市场 <select id="market"><option value="US">美国</option><option value="JP">日本</option></select></label>
+        <label>商品分类 <select id="categories"></select></label>
+        <label>时长 <select id="duration-filter"><option value="all">全部</option><option value="short">30 秒及以内</option><option value="medium">31–60 秒</option><option value="long">60 秒以上</option></select></label>
+        <label>播放量 <select id="view-filter"><option value="0">全部</option><option value="10000">1 万以上</option><option value="100000">10 万以上</option><option value="1000000">100 万以上</option></select></label>
+        <label>推广方式 <select id="promotion-filter"><option value="all">全部</option><option value="true">广告</option><option value="false">非广告</option></select></label>
+        <label>内容来源 <select id="source-filter"><option value="all">全部</option><option value="true">AI</option><option value="false">非 AI</option></select></label>
+        <label>发布日期起 <input type="date" id="date-from"></label>
+        <label>发布日期止 <input type="date" id="date-through"></label>
+      </div>
     </section>
 
     <section class="results" aria-labelledby="results-title">
@@ -67,7 +76,7 @@
 
     <footer class="site-footer">
       <span>来源 CreatOK Research</span>
-      <span>播放量、销量和 GMV 为收录作品累计值 · GMV 以美元计</span>
+      <span>播放量、销量和 GMV 为收录作品累计值 · 美区 GMV 以美元计，日本显示来源原值</span>
     </footer>
   </main>
 

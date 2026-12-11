@@ -21,7 +21,41 @@ const pageLabel = document.querySelector("#page-label");
 let entries = [];
 let categories = [];
 let order = "views";
-let category = "all";
+let market = "US";
+const groups = {
+  "手机与数码": ["phone-case", "mobile", "power", "tablet"],
+  "美妆个护": ["oral", "care"],
+  "汽车与摩托车": ["car-interior", "car-electronics"],
+  "箱包": ["bag-accessories", "bag"],
+  "时尚配件": ["fashion"],
+};
+const creatokUsCategories = [
+  "手机与数码", "美妆个护", "女装与女士内衣", "男装与男士内衣", "居家日用", "时尚配件",
+  "穆斯林时尚", "箱包", "鞋靴", "母婴用品", "厨房用品", "运动与户外", "食品饮料",
+  "电脑办公", "玩具和爱好", "儿童时尚", "汽车与摩托车", "宠物用品", "家电",
+  "家纺布艺", "家装建材", "五金工具", "图书&杂志&音频", "保健", "珠宝与衍生品",
+  "家具", "收藏品", "虚拟商品", "二手", "其他", "票务与代金劵",
+];
+const selected = (id) => document.querySelector("#" + id).value;
+const marketRows = () => entries.filter((row) => (row.region || "US") === market);
+
+function matchesFilters(row) {
+  const duration = selected("duration-filter");
+  if (duration !== "all") {
+    if (!Number.isFinite(row.duration)) return false;
+    const band = row.duration <= 30 ? "short" : row.duration <= 60 ? "medium" : "long";
+    if (band !== duration) return false;
+  }
+  const minimum = Number(selected("view-filter"));
+  if (minimum && !(row.views >= minimum)) return false;
+  const promotion = selected("promotion-filter");
+  if (promotion !== "all" && String(row.isAd) !== promotion) return false;
+  const source = selected("source-filter");
+  if (source !== "all" && String(row.isAI) !== source) return false;
+  const from = selected("date-from"), through = selected("date-through");
+  return !(from && (!row.publishedDate || row.publishedDate < from)
+    || through && (!row.publishedDate || row.publishedDate > through));
+}
 let page = 1;
 
 function formatDuration(seconds) {
@@ -36,7 +70,7 @@ function addMetric(card, field, value) {
     node.textContent = "—";
     return;
   }
-  const isMoney = field === "gmv";
+  const isMoney = field === "gmv" && market === "US";
   const exact = (isMoney ? money : number).format(value);
   node.textContent = isMoney && value < 1000 ? exact : (isMoney ? "$" : "") + compact(value);
   node.title = exact;
@@ -98,8 +132,11 @@ function makeCard(row, position) {
 
 function render() {
   const query = search.value.trim().toLowerCase();
-  const visible = entries
-    .filter((row) => category === "all" || category === row.category)
+  const category = categoryGroup.value;
+  const group = category.startsWith("group:") ? (groups[category.slice(6)] || []) : null;
+  const visible = marketRows()
+    .filter((row) => category === "all" || category === row.category || group?.includes(row.category))
+    .filter(matchesFilters)
     .filter((row) => `${row.title} ${row.caption} ${row.author} ${row.categoryLabel}`.toLowerCase().includes(query))
     .sort((a, b) => ((b[order] ?? -1) - (a[order] ?? -1)) || a.rank - b.rank);
   const totalPages = Math.max(1, Math.ceil(visible.length / pageSize));
@@ -115,36 +152,39 @@ function render() {
 }
 
 function renderCategories() {
-  const options = [{ key: "all", label: "全部", count: entries.length }, ...categories];
-  for (const option of options) {
-    const button = document.createElement("button");
-    button.type = "button";
-    button.dataset.category = option.key;
-    button.setAttribute("aria-pressed", String(category === option.key));
-    button.append(option.label);
-    const count = document.createElement("span");
-    count.className = "category-count";
-    count.textContent = option.count;
-    button.append(count);
-    button.addEventListener("click", () => {
-      category = option.key;
-      page = 1;
-      for (const tab of categoryGroup.querySelectorAll("button")) {
-        tab.setAttribute("aria-pressed", String(tab === button));
-      }
-      render();
-    });
-    categoryGroup.append(button);
+  const counts = new Map();
+  const rows = marketRows();
+  for (const row of rows) counts.set(row.category, 1 + (counts.get(row.category) || 0));
+  categoryGroup.replaceChildren(new Option(`全部分类（${rows.length}）`, "all"));
+  const grouped = new Set();
+  for (const label of market === "US" ? creatokUsCategories : Object.keys(groups)) {
+    const keys = groups[label] || [];
+    const current = categories.filter((c) => keys.includes(c.key) && counts.has(c.key));
+    if (!current.length) {
+      if (market === "US") categoryGroup.append(new Option(`${label}（0）`, "group:" + label));
+      continue;
+    }
+    const group = document.createElement("optgroup");
+    group.label = label;
+    group.append(new Option(`全部${label}（${current.reduce((n, c) => n + counts.get(c.key), 0)}）`, "group:" + label));
+    for (const c of current) {
+      group.append(new Option(`${c.label}（${counts.get(c.key)}）`, c.key));
+      grouped.add(c.key);
+    }
+    categoryGroup.append(group);
+  }
+  for (const c of categories) {
+    if (counts.has(c.key) && !grouped.has(c.key)) categoryGroup.append(new Option(`${c.label}（${counts.get(c.key)}）`, c.key));
   }
 }
 
 function renderSummary() {
   for (const field of ["views", "sales", "gmv"]) {
-    const values = entries.map((row) => row[field]).filter(Number.isFinite);
+    const values = marketRows().map((row) => row[field]).filter(Number.isFinite);
     const sum = values.reduce((total, value) => total + value, 0);
-    const exact = (field === "gmv" ? money : number).format(sum);
+    const exact = (field === "gmv" && market === "US" ? money : number).format(sum);
     const node = document.querySelector(`#total-${field}`);
-    node.textContent = (field === "gmv" ? "$" : "") + compact(sum);
+    node.textContent = (field === "gmv" && market === "US" ? "$" : "") + compact(sum);
     node.title = exact;
   }
 }
@@ -171,6 +211,18 @@ try {
   }
   renderCategories();
   renderSummary();
+  document.querySelector("#trend-filters").addEventListener("change", (event) => {
+    if (event.target.id === "market") {
+      market = event.target.value;
+      const banner = document.querySelector(".market");
+      banner.querySelector(".market-badge").textContent = market;
+      banner.lastChild.textContent = market === "JP" ? " TikTok Shop 日本站" : " TikTok Shop 美国站";
+      renderCategories();
+      renderSummary();
+    }
+    page = 1;
+    render();
+  });
   search.addEventListener("input", () => {
     page = 1;
     render();

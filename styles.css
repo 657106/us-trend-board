@@ -235,3 +235,7 @@ h1 { margin: 0; font-size: clamp(2.25rem, 5.1vw, 3.65rem); font-weight: 800; lin
 }
 
 .likes { position: absolute; z-index: 1; top: 10px; right: 10px; padding: 6px 8px; border-radius: 6px; color: #fff; background: #211a36d9; font-size: .78rem; font-weight: 730; font-variant-numeric: tabular-nums; }
+
+.trend-filters { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 12px; }
+.trend-filters label { display: flex; align-items: center; gap: 5px; font-size: .84rem; color: #564d73; }
+.trend-filters select, .trend-filters input { max-width: 100%; border: 1px solid #e2dcef; border-radius: 7px; padding: 6px; background: #f9f7fc; color: #31274a; font: inherit; }
