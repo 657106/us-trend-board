@@ -2,33 +2,33 @@
   "region": "US",
   "publishedFrom": "2026-12-03",
   "publishedThrough": "2026-12-10",
-  "snapshotDate": "2026-12-11",
+  "snapshotDate": "2026-12-12",
   "timezone": "Asia/Hong_Kong",
   "categories": [
     {
       "key": "phone-case",
       "label": "手机壳",
-      "count": 52
+      "count": 56
     },
     {
       "key": "mobile",
       "label": "手机配件",
-      "count": 80
+      "count": 97
     },
     {
       "key": "power",
       "label": "通用数码配件",
-      "count": 51
+      "count": 63
     },
     {
       "key": "oral",
       "label": "鼻腔与口腔护理",
-      "count": 91
+      "count": 113
     },
     {
       "key": "care",
       "label": "个护电器",
-      "count": 46
+      "count": 74
     },
     {
       "key": "car-interior",
@@ -1061,8 +1061,29 @@
       "observedDate": "2026-12-11"
     },
     {
+      "id": "7715632478739778846",
+      "region": "US",
+      "title": "be easing them cramps so fast 😩",
+      "caption": "be easing them cramps so fast 😩",
+      "author": "@_1kenyiah",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 684270,
+      "sales": 0,
+      "gmv": 0,
+      "likes": 10831,
+      "duration": 10,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@_1kenyiah/video/7715632478739778846",
+      "cover": "7715632478739778846.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 49
+    },
+    {
       "id": "7714898185130413342",
-      "rank": 49,
+      "rank": 50,
       "category": "fashion",
       "categoryLabel": "时尚配件",
       "title": "This teal>> might be my new color im defo getting more",
@@ -1083,7 +1104,7 @@
     },
     {
       "id": "7716368580060679437",
-      "rank": 50,
+      "rank": 51,
       "category": "fashion",
       "categoryLabel": "时尚配件",
       "title": "@fivedollaz123 的带货视频",
@@ -1104,7 +1125,7 @@
     },
     {
       "id": "7716651249843670303",
-      "rank": 51,
+      "rank": 52,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "help they’ve taken over our tiktok shop",
@@ -1125,7 +1146,7 @@
     },
     {
       "id": "7716156246507703582",
-      "rank": 52,
+      "rank": 53,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "the practical stocking stuffer your little girls will love⚔️💜✨ @Colgate",
@@ -1146,7 +1167,7 @@
     },
     {
       "id": "7715648303907573023",
-      "rank": 53,
+      "rank": 54,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "@MelloPop Cases 🐆🐆🐆",
@@ -1167,7 +1188,7 @@
     },
     {
       "id": "7715261127441141005",
-      "rank": 54,
+      "rank": 55,
       "category": "fashion",
       "categoryLabel": "时尚配件",
       "title": "Shout out to @FRODIO 🔥🔥",
@@ -1188,7 +1209,7 @@
     },
     {
       "id": "7715798844788804894",
-      "rank": 55,
+      "rank": 56,
       "category": "fashion",
       "categoryLabel": "时尚配件",
       "title": "Tiktokshop must be stopped 😭😭",
@@ -1226,11 +1247,32 @@
       "url": "https://www.tiktok.com/@riho_shop/video/7715416311819537665",
       "cover": "7715416311819537665.jpg",
       "observedDate": "2026-12-11",
-      "rank": 56
+      "rank": 57
+    },
+    {
+      "id": "7715685329038036238",
+      "region": "US",
+      "title": "@leah.jenelle",
+      "caption": "",
+      "author": "@leah.jenelle",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 610671,
+      "sales": 165,
+      "gmv": 3939,
+      "likes": 3028,
+      "duration": 109,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@leah.jenelle/video/7715685329038036238",
+      "cover": "7715685329038036238.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 58
     },
     {
       "id": "7715595098351865118",
-      "rank": 57,
+      "rank": 59,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "Una pasta que promete ayudarte con el amarillo de tus dientes 🦷 y además a cuidar el estamal…",
@@ -1251,7 +1293,7 @@
     },
     {
       "id": "7715875394494221582",
-      "rank": 58,
+      "rank": 60,
       "category": "fashion",
       "categoryLabel": "时尚配件",
       "title": "The Mermaid Sisters “Icicle” ❄️ A frosty new look for the holidays ❄️",
@@ -1272,7 +1314,7 @@
     },
     {
       "id": "7715716425901411615",
-      "rank": 59,
+      "rank": 61,
       "category": "car-electronics",
       "categoryLabel": "车载电子",
       "title": "Grab one of these before the sale ends",
@@ -1293,7 +1335,7 @@
     },
     {
       "id": "7714885577446935822",
-      "rank": 60,
+      "rank": 62,
       "category": "car-electronics",
       "categoryLabel": "车载电子",
       "title": "POV: You meet a giant frog on the road... 🐸",
@@ -1314,7 +1356,7 @@
     },
     {
       "id": "7714795168242683150",
-      "rank": 61,
+      "rank": 63,
       "category": "care",
       "categoryLabel": "个护电器",
       "title": "@Lymneth",
@@ -1335,7 +1377,7 @@
     },
     {
       "id": "7715510073161698574",
-      "rank": 62,
+      "rank": 64,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "@samjeffhop 的带货视频",
@@ -1356,7 +1398,7 @@
     },
     {
       "id": "7714891618188348703",
-      "rank": 63,
+      "rank": 65,
       "category": "care",
       "categoryLabel": "个护电器",
       "title": "Replying to @🥀Vengeance🥀 legs shaking like a MF",
@@ -1377,7 +1419,7 @@
     },
     {
       "id": "7716943343246167326",
-      "rank": 64,
+      "rank": 66,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "@marielayroberto 的带货视频",
@@ -1398,7 +1440,7 @@
     },
     {
       "id": "7715603001833950495",
-      "rank": 65,
+      "rank": 67,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "What a funny surprise lol @BLAVOR ENERGY",
@@ -1419,7 +1461,7 @@
     },
     {
       "id": "7715111359796579597",
-      "rank": 66,
+      "rank": 68,
       "category": "care",
       "categoryLabel": "个护电器",
       "title": "@Shark Beauty",
@@ -1440,7 +1482,7 @@
     },
     {
       "id": "7715754901791329567",
-      "rank": 67,
+      "rank": 69,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "The Ultimate Bedtime Phone Stand With Remote Control-Watch Videos, Read E-books & Scroll Han…",
@@ -1461,7 +1503,7 @@
     },
     {
       "id": "7716258082300513549",
-      "rank": 68,
+      "rank": 70,
       "category": "care",
       "categoryLabel": "个护电器",
       "title": "So obsessed!! @wavytalkofficial",
@@ -1482,7 +1524,7 @@
     },
     {
       "id": "7716086485073612063",
-      "rank": 69,
+      "rank": 71,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "The best gift",
@@ -1503,7 +1545,7 @@
     },
     {
       "id": "7715539996702280990",
-      "rank": 70,
+      "rank": 72,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "@hismile",
@@ -1524,7 +1566,7 @@
     },
     {
       "id": "7714786503712394510",
-      "rank": 71,
+      "rank": 73,
       "category": "care",
       "categoryLabel": "个护电器",
       "title": "He really thought his was better😂",
@@ -1545,7 +1587,7 @@
     },
     {
       "id": "7716198774766374158",
-      "rank": 72,
+      "rank": 74,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "This is a must in your routine",
@@ -1566,7 +1608,7 @@
     },
     {
       "id": "7714807378058792205",
-      "rank": 73,
+      "rank": 75,
       "category": "care",
       "categoryLabel": "个护电器",
       "title": "Start water flossing to help your bad breath.",
@@ -1604,11 +1646,11 @@
       "url": "https://www.tiktok.com/@taku_takkun_/video/7716830982841617665",
       "cover": "7716830982841617665.jpg",
       "observedDate": "2026-12-11",
-      "rank": 74
+      "rank": 76
     },
     {
       "id": "7716095032209460494",
-      "rank": 75,
+      "rank": 77,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "lol @hismile",
@@ -1646,11 +1688,11 @@
       "url": "https://www.tiktok.com/@ono_no_imoko_/video/7716144055985474834",
       "cover": "7716144055985474834.jpg",
       "observedDate": "2026-12-11",
-      "rank": 76
+      "rank": 78
     },
     {
       "id": "7715382843492306189",
-      "rank": 77,
+      "rank": 79,
       "category": "care",
       "categoryLabel": "个护电器",
       "title": "¡Transforma tu rutina de higiene bucal con tecnología! Este limpiador ultrasónico llega a lo…",
@@ -1688,11 +1730,11 @@
       "url": "https://www.tiktok.com/@nigaoeshi_mai/video/7717198237572123922",
       "cover": "7717198237572123922.jpg",
       "observedDate": "2026-12-11",
-      "rank": 78
+      "rank": 80
     },
     {
       "id": "7714749092622044447",
-      "rank": 79,
+      "rank": 81,
       "category": "car-electronics",
       "categoryLabel": "车载电子",
       "title": "hot girls hit curbs or whatever they say... this sound haunts me🤢",
@@ -1713,7 +1755,7 @@
     },
     {
       "id": "7714937812990053646",
-      "rank": 80,
+      "rank": 82,
       "category": "care",
       "categoryLabel": "个护电器",
       "title": "love a bedtime back massage 🫶",
@@ -1734,7 +1776,7 @@
     },
     {
       "id": "7716218666538372366",
-      "rank": 81,
+      "rank": 83,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "Such a good deal today#tiktokshopholidayhaul",
@@ -1755,7 +1797,7 @@
     },
     {
       "id": "7716081191660670239",
-      "rank": 82,
+      "rank": 84,
       "category": "car-electronics",
       "categoryLabel": "车载电子",
       "title": "This is a gamechanger for your car",
@@ -1776,7 +1818,7 @@
     },
     {
       "id": "7714959695118634254",
-      "rank": 83,
+      "rank": 85,
       "category": "care",
       "categoryLabel": "个护电器",
       "title": "The neck massager is back🙌",
@@ -1797,7 +1839,7 @@
     },
     {
       "id": "7715998605584239886",
-      "rank": 84,
+      "rank": 86,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "⬆️One of the essentials⬆️      @GuruNanda LLC @Puneet Nanda bridge the gap",
@@ -1818,7 +1860,7 @@
     },
     {
       "id": "7716015860531465502",
-      "rank": 85,
+      "rank": 87,
       "category": "care",
       "categoryLabel": "个护电器",
       "title": "#lamansionvip #karelyruiz #lacukis",
@@ -1839,7 +1881,7 @@
     },
     {
       "id": "7714836405012172063",
-      "rank": 86,
+      "rank": 88,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "great addition",
@@ -1860,7 +1902,7 @@
     },
     {
       "id": "7714902834252090655",
-      "rank": 87,
+      "rank": 89,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "Whiter teeth, three shades in just two weeks clinically proven Use Gurunanda oxy BURST white…",
@@ -1881,7 +1923,7 @@
     },
     {
       "id": "7715619432176864542",
-      "rank": 88,
+      "rank": 90,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "⬆️New mouthwash to unlock⬆️",
@@ -1902,7 +1944,7 @@
     },
     {
       "id": "7715677861604035854",
-      "rank": 89,
+      "rank": 91,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "#charger #portable #magsafe #clean",
@@ -1923,7 +1965,7 @@
     },
     {
       "id": "7715617135996833054",
-      "rank": 90,
+      "rank": 92,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "you can thank me laterrrrrr",
@@ -1944,7 +1986,7 @@
     },
     {
       "id": "7715027732249218317",
-      "rank": 91,
+      "rank": 93,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "Cobertura total de bordes curvos: olvídate de los bordes astillados para siempre..",
@@ -1965,7 +2007,7 @@
     },
     {
       "id": "7715647327796530463",
-      "rank": 92,
+      "rank": 94,
       "category": "care",
       "categoryLabel": "个护电器",
       "title": "@ATOPSKINS.US",
@@ -1986,7 +2028,7 @@
     },
     {
       "id": "7715953576459259150",
-      "rank": 93,
+      "rank": 95,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "@dritheunicorn1 的带货视频",
@@ -2024,11 +2066,11 @@
       "url": "https://www.tiktok.com/@magicjohn.japan/video/7715376213954399509",
       "cover": "7715376213954399509.jpg",
       "observedDate": "2026-12-11",
-      "rank": 94
+      "rank": 96
     },
     {
       "id": "7714617567154916639",
-      "rank": 95,
+      "rank": 97,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "I wish I found this sooner… 😳",
@@ -2049,7 +2091,7 @@
     },
     {
       "id": "7715889696609455390",
-      "rank": 96,
+      "rank": 98,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "#dientesblancos #dientes #dentista #salud",
@@ -2070,7 +2112,7 @@
     },
     {
       "id": "7714792776218578189",
-      "rank": 97,
+      "rank": 99,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "This is a must for bad breath!",
@@ -2090,8 +2132,29 @@
       "observedDate": "2026-12-10"
     },
     {
+      "id": "7715847903134240030",
+      "region": "US",
+      "title": "#freshbreath for the holidays… #firstimpression #mouthwash #mouthcare #Gift",
+      "caption": "#freshbreath for the holidays… #firstimpression #mouthwash #mouthcare #Gift",
+      "author": "@jimscart444",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 280985,
+      "sales": 10,
+      "gmv": 585,
+      "likes": 615,
+      "duration": 29,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@jimscart444/video/7715847903134240030",
+      "cover": "7715847903134240030.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 100
+    },
+    {
       "id": "7716258548040224013",
-      "rank": 98,
+      "rank": 101,
       "category": "care",
       "categoryLabel": "个护电器",
       "title": "He actually thought he was gonna win😂",
@@ -2112,7 +2175,7 @@
     },
     {
       "id": "7715595056907832589",
-      "rank": 99,
+      "rank": 102,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "you brush twice a day and they're still yellow. this is why     @gurunanda.official @iampune…",
@@ -2133,7 +2196,7 @@
     },
     {
       "id": "7715622891198434573",
-      "rank": 100,
+      "rank": 103,
       "category": "care",
       "categoryLabel": "个护电器",
       "title": "#foilshaver #shaver",
@@ -2154,7 +2217,7 @@
     },
     {
       "id": "7715220563211390238",
-      "rank": 101,
+      "rank": 104,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "#foryoupage #tiktokshop #octobuddy #suctionphonemount #sale",
@@ -2192,7 +2255,7 @@
       "url": "https://www.tiktok.com/@r412eijvon3/video/7715357823634328853",
       "cover": "7715357823634328853.jpg",
       "observedDate": "2026-12-11",
-      "rank": 102
+      "rank": 105
     },
     {
       "id": "7714896543223942452",
@@ -2213,7 +2276,7 @@
       "url": "https://www.tiktok.com/@magicjohn.japan/video/7714896543223942452",
       "cover": "7714896543223942452.jpg",
       "observedDate": "2026-12-11",
-      "rank": 103
+      "rank": 106
     },
     {
       "id": "7715405788361133333",
@@ -2234,11 +2297,11 @@
       "url": "https://www.tiktok.com/@magicjohn.japan/video/7715405788361133333",
       "cover": "7715405788361133333.jpg",
       "observedDate": "2026-12-11",
-      "rank": 104
+      "rank": 107
     },
     {
       "id": "7715467285661519118",
-      "rank": 105,
+      "rank": 108,
       "category": "car-electronics",
       "categoryLabel": "车载电子",
       "title": "On his phone or fell asleep?",
@@ -2259,7 +2322,7 @@
     },
     {
       "id": "7716087484777549069",
-      "rank": 106,
+      "rank": 109,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "Surge Outdoor magnetic phone stand and fidget spinner combo that props your phone up and kee…",
@@ -2280,7 +2343,7 @@
     },
     {
       "id": "7715856824376773902",
-      "rank": 107,
+      "rank": 110,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "Stylish and attractive cat-ear shockproof phone case with a wrist strap#iphone",
@@ -2301,7 +2364,7 @@
     },
     {
       "id": "7714817773167283487",
-      "rank": 108,
+      "rank": 111,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "Tuff phone case",
@@ -2322,7 +2385,7 @@
     },
     {
       "id": "7714948480074026253",
-      "rank": 109,
+      "rank": 112,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "My favorite toothbrush !",
@@ -2360,11 +2423,11 @@
       "url": "https://www.tiktok.com/@japanfinds0/video/7715385867103145237",
       "cover": "7715385867103145237.jpg",
       "observedDate": "2026-12-11",
-      "rank": 110
+      "rank": 113
     },
     {
       "id": "7715849601588186382",
-      "rank": 111,
+      "rank": 114,
       "category": "care",
       "categoryLabel": "个护电器",
       "title": "#eyebrowshaping #eyebrowthreading #eyebrowwaxing",
@@ -2402,11 +2465,11 @@
       "url": "https://www.tiktok.com/@shikikzdqkx/video/7715392178385653013",
       "cover": "7715392178385653013.jpg",
       "observedDate": "2026-12-11",
-      "rank": 112
+      "rank": 115
     },
     {
       "id": "7714757809379790093",
-      "rank": 113,
+      "rank": 116,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "#whiteteeth #cavity #sensitiveteeth",
@@ -2427,7 +2490,7 @@
     },
     {
       "id": "7715551273457700126",
-      "rank": 114,
+      "rank": 117,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "@samjeffhop 的带货视频",
@@ -2448,7 +2511,7 @@
     },
     {
       "id": "7715689672818560269",
-      "rank": 115,
+      "rank": 118,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "Estoy empezando a ser un poco más organizado y me encanta esto 👍🏼 123X",
@@ -2469,7 +2532,7 @@
     },
     {
       "id": "7714891383038938398",
-      "rank": 116,
+      "rank": 119,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "#anime #otaku #animetok",
@@ -2490,7 +2553,7 @@
     },
     {
       "id": "7715920966328667422",
-      "rank": 117,
+      "rank": 120,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "Stop saying \"i'll post when I have a better setup.\" THIS IS THE SETUP, LOCK IN BRO😭🔥",
@@ -2528,11 +2591,11 @@
       "url": "https://www.tiktok.com/@taku_takkun_/video/7716484280829988114",
       "cover": "7716484280829988114.jpg",
       "observedDate": "2026-12-11",
-      "rank": 118
+      "rank": 121
     },
     {
       "id": "7715173323201694990",
-      "rank": 119,
+      "rank": 122,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "Run and grab yours !",
@@ -2570,11 +2633,11 @@
       "url": "https://www.tiktok.com/@magicjohn.japan/video/7715406126837222662",
       "cover": "7715406126837222662.jpg",
       "observedDate": "2026-12-11",
-      "rank": 120
+      "rank": 123
     },
     {
       "id": "7714776193370754317",
-      "rank": 121,
+      "rank": 124,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "@zarialakaye 的带货视频",
@@ -2595,7 +2658,7 @@
     },
     {
       "id": "7716194890501213454",
-      "rank": 122,
+      "rank": 125,
       "category": "care",
       "categoryLabel": "个护电器",
       "title": "#neckpain #heattherapy #chronicpain #necktension #neckpainrelief",
@@ -2616,7 +2679,7 @@
     },
     {
       "id": "7714799729409805599",
-      "rank": 123,
+      "rank": 126,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "this is insane",
@@ -2637,7 +2700,7 @@
     },
     {
       "id": "7715606722445937933",
-      "rank": 124,
+      "rank": 127,
       "category": "care",
       "categoryLabel": "个护电器",
       "title": "Replying to @🌇A_I_M_E_E🌇 absolutely love this",
@@ -2658,7 +2721,7 @@
     },
     {
       "id": "7715576706135887117",
-      "rank": 125,
+      "rank": 128,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "dream case🪽",
@@ -2696,11 +2759,32 @@
       "url": "https://www.tiktok.com/@koji_ogu/video/7714981941644201237",
       "cover": "7714981941644201237.jpg",
       "observedDate": "2026-12-11",
-      "rank": 126
+      "rank": 129
+    },
+    {
+      "id": "7715569265591569695",
+      "region": "US",
+      "title": "Don’t miss this sale, these are very affordable now! #handmassager #medcursor",
+      "caption": "Don’t miss this sale, these are very affordable now! #handmassager #medcursor",
+      "author": "@myfamilypov",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 176423,
+      "sales": 0,
+      "gmv": 0,
+      "likes": 217,
+      "duration": 40,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@myfamilypov/video/7715569265591569695",
+      "cover": "7715569265591569695.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 130
     },
     {
       "id": "7715213430445100301",
-      "rank": 127,
+      "rank": 131,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "the last 10 seconds of the date",
@@ -2721,7 +2805,7 @@
     },
     {
       "id": "7716026324304891167",
-      "rank": 128,
+      "rank": 132,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "Case protector para la llave de Toyota, resistente a golpes y caídas, compatible con Toyota…",
@@ -2742,7 +2826,7 @@
     },
     {
       "id": "7715251716215655694",
-      "rank": 129,
+      "rank": 133,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "He needs it and you know it",
@@ -2762,8 +2846,29 @@
       "observedDate": "2026-12-11"
     },
     {
+      "id": "7715591674868649230",
+      "region": "US",
+      "title": "hermoso este cabello y todo lo que me duró 😍😍 #giftideas #christmas #holidaygift #holidayhair",
+      "caption": "hermoso este cabello y todo lo que me duró 😍😍 #giftideas #christmas #holidaygift #holidayhair",
+      "author": "@lavalentinaz",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 165027,
+      "sales": 42,
+      "gmv": 2033,
+      "likes": 1172,
+      "duration": 46,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@lavalentinaz/video/7715591674868649230",
+      "cover": "7715591674868649230.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 134
+    },
+    {
       "id": "7715754661264837902",
-      "rank": 130,
+      "rank": 135,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "The best gift",
@@ -2784,7 +2889,7 @@
     },
     {
       "id": "7715704574950018335",
-      "rank": 131,
+      "rank": 136,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "@127g07 的带货视频",
@@ -2805,7 +2910,7 @@
     },
     {
       "id": "7715201339713801485",
-      "rank": 132,
+      "rank": 137,
       "category": "car-electronics",
       "categoryLabel": "车载电子",
       "title": "Diesel Heater",
@@ -2826,7 +2931,7 @@
     },
     {
       "id": "7715407617811696909",
-      "rank": 133,
+      "rank": 138,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "i get so many compliments on this phone case it’s insane 🙈🐆",
@@ -2864,11 +2969,11 @@
       "url": "https://www.tiktok.com/@magicjohn.japan/video/7715378227534990612",
       "cover": "7715378227534990612.jpg",
       "observedDate": "2026-12-11",
-      "rank": 134
+      "rank": 139
     },
     {
       "id": "7715150658524941598",
-      "rank": 135,
+      "rank": 140,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "#Gift #mouthwash #freshbreath #gingivitis",
@@ -2906,11 +3011,11 @@
       "url": "https://www.tiktok.com/@katsumatan8/video/7716457697247366421",
       "cover": "7716457697247366421.jpg",
       "observedDate": "2026-12-11",
-      "rank": 136
+      "rank": 141
     },
     {
       "id": "7715361205400898846",
-      "rank": 137,
+      "rank": 142,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "#ceelike #purplemouthwash #mouthwash #teethwhitening #tiktokshop",
@@ -2931,7 +3036,7 @@
     },
     {
       "id": "7714876180096109854",
-      "rank": 138,
+      "rank": 143,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "Have fresh breath all day for less🥶#oralspray#freshbreath#fyp",
@@ -2969,11 +3074,11 @@
       "url": "https://www.tiktok.com/@rina_fam_camp/video/7715786998891547922",
       "cover": "7715786998891547922.jpg",
       "observedDate": "2026-12-11",
-      "rank": 139
+      "rank": 144
     },
     {
       "id": "7715221082017500429",
-      "rank": 140,
+      "rank": 145,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "just how it is",
@@ -2994,7 +3099,7 @@
     },
     {
       "id": "7714914177411763470",
-      "rank": 141,
+      "rank": 146,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "Tooth Armour 😎",
@@ -3032,11 +3137,11 @@
       "url": "https://www.tiktok.com/@magicjohn.japan/video/7715414589046934804",
       "cover": "7715414589046934804.jpg",
       "observedDate": "2026-12-11",
-      "rank": 142
+      "rank": 147
     },
     {
       "id": "7715445610282749198",
-      "rank": 143,
+      "rank": 148,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "new case💓💓",
@@ -3057,7 +3162,7 @@
     },
     {
       "id": "7714856591727561998",
-      "rank": 144,
+      "rank": 149,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "Not my dog clocking in for her influencer shift. 😂 This is your sign to get a ring light!",
@@ -3078,7 +3183,7 @@
     },
     {
       "id": "7715615958299184398",
-      "rank": 145,
+      "rank": 150,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "brushing harder can make them look more yellow. this is why     @gurunanda.official @iampune…",
@@ -3099,7 +3204,7 @@
     },
     {
       "id": "7714940864149130527",
-      "rank": 146,
+      "rank": 151,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "Replying to @119👑 what’s right ?   for straight",
@@ -3120,7 +3225,7 @@
     },
     {
       "id": "7716024123104709918",
-      "rank": 147,
+      "rank": 152,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "The easiest way to keep your handbag collection organized! The adjustable dividers fit diffe…",
@@ -3141,7 +3246,7 @@
     },
     {
       "id": "7715512629124467982",
-      "rank": 148,
+      "rank": 153,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "Cualquier duda pregunta dejamelo saber en los comentarios✨☺️",
@@ -3179,11 +3284,11 @@
       "url": "https://www.tiktok.com/@themoneyteam3238/video/7716032755708022024",
       "cover": "7716032755708022024.jpg",
       "observedDate": "2026-12-11",
-      "rank": 149
+      "rank": 154
     },
     {
       "id": "7715679343153859854",
-      "rank": 150,
+      "rank": 155,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "If she catches it she opens it…      @Ceelike Oral Care",
@@ -3221,11 +3326,11 @@
       "url": "https://www.tiktok.com/@bae_mai21/video/7716017512327974164",
       "cover": "7716017512327974164.jpg",
       "observedDate": "2026-12-11",
-      "rank": 151
+      "rank": 156
     },
     {
       "id": "7715133181531344159",
-      "rank": 152,
+      "rank": 157,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "50% off rn this fire case🙏🏻",
@@ -3246,7 +3351,7 @@
     },
     {
       "id": "7715906078139010317",
-      "rank": 153,
+      "rank": 158,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "Not risking the new iPhone on a poor quality mount",
@@ -3284,11 +3389,11 @@
       "url": "https://www.tiktok.com/@tiktokshop.hacker/video/7715962761716567348",
       "cover": "7715962761716567348.jpg",
       "observedDate": "2026-12-11",
-      "rank": 154
+      "rank": 159
     },
     {
       "id": "7715060584168951070",
-      "rank": 155,
+      "rank": 160,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "Finally! A Satin Bonnet That ActuallyFits#SatinBonnet#HairCareEssentials #TikTokMadeMeBuylt",
@@ -3309,7 +3414,7 @@
     },
     {
       "id": "7715318536750599454",
-      "rank": 156,
+      "rank": 161,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "#cardecor #bling #pendant #girlythings #fyp",
@@ -3330,7 +3435,7 @@
     },
     {
       "id": "7715197534066576653",
-      "rank": 157,
+      "rank": 162,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "fowin utopia had the cutest hello kitty cases",
@@ -3351,7 +3456,7 @@
     },
     {
       "id": "7714984260108684558",
-      "rank": 158,
+      "rank": 163,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "@andersonsfinds 的带货视频",
@@ -3372,7 +3477,7 @@
     },
     {
       "id": "7715884829606235405",
-      "rank": 159,
+      "rank": 164,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "@stormididit 的带货视频",
@@ -3393,7 +3498,7 @@
     },
     {
       "id": "7714749555706842398",
-      "rank": 160,
+      "rank": 165,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "catch me ordering anything on a dinner date now",
@@ -3431,11 +3536,32 @@
       "url": "https://www.tiktok.com/@magicjohn.japan/video/7714897629339077909",
       "cover": "7714897629339077909.jpg",
       "observedDate": "2026-12-11",
-      "rank": 161
+      "rank": 166
+    },
+    {
+      "id": "7715523089521495326",
+      "region": "US",
+      "title": "Esta nueva tecnología es una locura 😳😳 #automaticcurler #curls #tiktokshopholidayhaul #haircare #dis",
+      "caption": "Esta nueva tecnología es una locura 😳😳 #automaticcurler #curls #tiktokshopholidayhaul #haircare #discoveryourgift",
+      "author": "@fabianafazioo",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 117464,
+      "sales": 0,
+      "gmv": 0,
+      "likes": 1633,
+      "duration": 48,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@fabianafazioo/video/7715523089521495326",
+      "cover": "7715523089521495326.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 167
     },
     {
       "id": "7715565501472115982",
-      "rank": 162,
+      "rank": 168,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "#dog #dogsweater #christmas #dogclothes #christmasgift",
@@ -3456,7 +3582,7 @@
     },
     {
       "id": "7714824833690799374",
-      "rank": 163,
+      "rank": 169,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "#cats #phonecase #kawaii #fashion",
@@ -3477,7 +3603,7 @@
     },
     {
       "id": "7715717237776125215",
-      "rank": 164,
+      "rank": 170,
       "category": "car-electronics",
       "categoryLabel": "车载电子",
       "title": "Grab one of these before the sale ends",
@@ -3498,7 +3624,7 @@
     },
     {
       "id": "7714915201417612575",
-      "rank": 165,
+      "rank": 171,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "I have a feeling she’s gonna want to brush her teeth all the time now @Colgate US",
@@ -3519,7 +3645,7 @@
     },
     {
       "id": "7715206102924676383",
-      "rank": 166,
+      "rank": 172,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "coffee breath before a meeting",
@@ -3540,7 +3666,7 @@
     },
     {
       "id": "7715984979557141773",
-      "rank": 167,
+      "rank": 173,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "cute phone power bank, both MagSafe and plug-in compatible 💜",
@@ -3578,11 +3704,11 @@
       "url": "https://www.tiktok.com/@warawanai.family/video/7715324338135715093",
       "cover": "7715324338135715093.jpg",
       "observedDate": "2026-12-11",
-      "rank": 168
+      "rank": 174
     },
     {
       "id": "7714876572632616205",
-      "rank": 169,
+      "rank": 175,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "Amazing deal",
@@ -3603,7 +3729,7 @@
     },
     {
       "id": "7715575986242276639",
-      "rank": 170,
+      "rank": 176,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "@kobesfinds1 的带货视频",
@@ -3624,7 +3750,7 @@
     },
     {
       "id": "7715620394769616141",
-      "rank": 171,
+      "rank": 177,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "#TiktokShopFallDealsForYou #stain #hismile #malaliento",
@@ -3645,7 +3771,7 @@
     },
     {
       "id": "7715051825015147806",
-      "rank": 172,
+      "rank": 178,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "Do you want one?",
@@ -3663,6 +3789,27 @@
       "isAd": false,
       "isAI": false,
       "observedDate": "2026-12-10"
+    },
+    {
+      "id": "7715497425019981086",
+      "region": "US",
+      "title": "Replying to @Nursing Bestie safe me so much 💵💵 @Euthymol US #tiktokshopholidayhaul #purpletoothpaste",
+      "caption": "Replying to @Nursing Bestie safe me so much 💵💵 @Euthymol US #tiktokshopholidayhaul #purpletoothpaste #euthymolwhiteningtoothpaste",
+      "author": "@shaneicyy",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 104307,
+      "sales": 21,
+      "gmv": 563,
+      "likes": 755,
+      "duration": 45,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@shaneicyy/video/7715497425019981086",
+      "cover": "7715497425019981086.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 179
     },
     {
       "id": "7715426162876583176",
@@ -3683,11 +3830,11 @@
       "url": "https://www.tiktok.com/@to__mo__ki/video/7715426162876583176",
       "cover": "7715426162876583176.jpg",
       "observedDate": "2026-12-11",
-      "rank": 173
+      "rank": 180
     },
     {
       "id": "7715922654502358285",
-      "rank": 174,
+      "rank": 181,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "Replying to @10/14/26♾️♾️🫶🏽",
@@ -3708,7 +3855,7 @@
     },
     {
       "id": "7715207273093647629",
-      "rank": 175,
+      "rank": 182,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "road trip breath check",
@@ -3729,7 +3876,7 @@
     },
     {
       "id": "7714969810794237198",
-      "rank": 176,
+      "rank": 183,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "#fyp",
@@ -3749,8 +3896,50 @@
       "observedDate": "2026-12-10"
     },
     {
+      "id": "7715805776278785310",
+      "region": "US",
+      "title": "#goodthing #tiktokshop #fyp #tiktok",
+      "caption": "#goodthing #tiktokshop #fyp #tiktok",
+      "author": "@kellymanera74044",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 100838,
+      "sales": 295,
+      "gmv": 9789,
+      "likes": 68,
+      "duration": 12,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@kellymanera74044/video/7715805776278785310",
+      "cover": "7715805776278785310.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 184
+    },
+    {
+      "id": "7715567812319759630",
+      "region": "US",
+      "title": "My friend’s reaction says it all! 😂🍑 These are NOT your ordinary workout shorts! The Mighty Life EMS",
+      "caption": "My friend’s reaction says it all! 😂🍑 These are NOT your ordinary workout shorts! The Mighty Life EMS Booty Lift Shorts use electrical muscle stimulation (EMS) technology to stimulate muscle contractions in targeted areas of your lower body, including your glutes and thighs. 🍑 Targeted glute and thigh muscle stimulation ⚡ 6 built-in EMS stimulation pads 🔥 8 different training modes 🙌 30 adjustable intensity levels 🔋 Rechargeable wireless controller 🖤 High-waisted design 🏡 Convenient for at-home use Simply put them on, connect the controller, select your preferred mode, and gradually adjust the intensity to your comfort level! As a certified online fitness coach, I love discovering interesting fitness technology that can complement an existing workout routine! Such a unique Christmas gift for your gym bestie or yourself! 🎄🎁 Check the orange basket for the holiday deal! 🛒 Designed to complement exercise, not replace it. Follow manufacturer safety instructions. #fitnesstips #GluteTraining #FitnessGadgets #EMSShorts #glutegrowth",
+      "author": "@jackedelsa",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 100330,
+      "sales": 1,
+      "gmv": 120,
+      "likes": 142,
+      "duration": 19,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@jackedelsa/video/7715567812319759630",
+      "cover": "7715567812319759630.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 185
+    },
+    {
       "id": "7715417268179438879",
-      "rank": 177,
+      "rank": 186,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "Si tu soporte actual se tambalea o no tiene carga inalámbrica, es hora de actualizarlo.#wire…",
@@ -3771,7 +3960,7 @@
     },
     {
       "id": "7716399716090613022",
-      "rank": 178,
+      "rank": 187,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "You'll neved catch me with bad breath lol😭",
@@ -3792,7 +3981,7 @@
     },
     {
       "id": "7715461302486912269",
-      "rank": 179,
+      "rank": 188,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "These are definitely up there in my Top 2 flavors fasho 😮‍💨",
@@ -3813,7 +4002,7 @@
     },
     {
       "id": "7714983249193323806",
-      "rank": 180,
+      "rank": 189,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "I’m starting to be a little more organized and I love this 👍🏼 123",
@@ -3833,8 +4022,29 @@
       "observedDate": "2026-12-10"
     },
     {
+      "id": "7715563862539521294",
+      "region": "US",
+      "title": "Such a good hot tool to have!! In loveeeee. #lanvier #lanviercurlingiron",
+      "caption": "Such a good hot tool to have!! In loveeeee. #lanvier #lanviercurlingiron",
+      "author": "@caroline.gold14",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 92788,
+      "sales": 3,
+      "gmv": 78,
+      "likes": 64,
+      "duration": 33,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@caroline.gold14/video/7715563862539521294",
+      "cover": "7715563862539521294.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 190
+    },
+    {
       "id": "7714825797583785246",
-      "rank": 181,
+      "rank": 191,
       "category": "car-electronics",
       "categoryLabel": "车载电子",
       "title": "@IYING SHOP.USA go get yours today they are selling out insanely fast!",
@@ -3872,11 +4082,32 @@
       "url": "https://www.tiktok.com/@moga45751yr/video/7715424882883857671",
       "cover": "7715424882883857671.jpg",
       "observedDate": "2026-12-11",
-      "rank": 182
+      "rank": 192
+    },
+    {
+      "id": "7715400718231899406",
+      "region": "US",
+      "title": "#hibig #beardtrimmer #musteatinmycity #MensGrooming #fpy",
+      "caption": "#hibig #beardtrimmer #musteatinmycity #MensGrooming #fpy",
+      "author": "@hibig_us",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 90424,
+      "sales": 21,
+      "gmv": 3903,
+      "likes": 269,
+      "duration": 46,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@hibig_us/video/7715400718231899406",
+      "cover": "7715400718231899406.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 193
     },
     {
       "id": "7716019201558727950",
-      "rank": 183,
+      "rank": 194,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "Get those teeth white again!",
@@ -3894,6 +4125,27 @@
       "isAd": true,
       "isAI": false,
       "observedDate": "2026-12-11"
+    },
+    {
+      "id": "7715595358297951502",
+      "region": "US",
+      "title": "🚨 ¿Estrías, celulitis, piel de naranja o pérdida de firmeza en el abdomen? INIA PULSE combina tecnol",
+      "caption": "🚨 ¿Estrías, celulitis, piel de naranja o pérdida de firmeza en el abdomen? INIA PULSE combina tecnología de luz roja, infrarrojo cercano y estimulación muscular EMS para complementar tu rutina de cuidado corporal. ✨ 4 modos de cuidado: ✅ Sculpt: Cuidado de la firmeza y apariencia abdominal. ✅ Smooth: Cuidado de la textura de la piel, especialmente en zonas con estrías y celulitis. ✅ Relief: Relajación y comodidad de la zona abdominal y lumbar. ✅ Knead: Pulsos rítmicos con sensación de masaje. 🛒 Pídelo tocando el carrito naranja arriba de mí nombre 👏 #INIAPULSE #CuidadoCorporal #CuidadoDeLaPiel #RutinaDeAutocuidado",
+      "author": "@emizapata.fit",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 89768,
+      "sales": 24,
+      "gmv": 8376,
+      "likes": 2342,
+      "duration": 64,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@emizapata.fit/video/7715595358297951502",
+      "cover": "7715595358297951502.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 195
     },
     {
       "id": "7716247386422562056",
@@ -3914,11 +4166,11 @@
       "url": "https://www.tiktok.com/@kurastore/video/7716247386422562056",
       "cover": "7716247386422562056.jpg",
       "observedDate": "2026-12-11",
-      "rank": 184
+      "rank": 196
     },
     {
       "id": "7715493569024298271",
-      "rank": 185,
+      "rank": 197,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "gaara>>",
@@ -3939,7 +4191,7 @@
     },
     {
       "id": "7715204021350436110",
-      "rank": 186,
+      "rank": 198,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "@samjeffhop 的带货视频",
@@ -3960,7 +4212,7 @@
     },
     {
       "id": "7714592676670115102",
-      "rank": 187,
+      "rank": 199,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "Before you buy another iPhone accessory, check out this screen protector.",
@@ -3981,7 +4233,7 @@
     },
     {
       "id": "7715270493883927822",
-      "rank": 188,
+      "rank": 200,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "@yunkiieee 的带货视频",
@@ -4019,11 +4271,11 @@
       "url": "https://www.tiktok.com/@asu_kurashi/video/7716373512637795592",
       "cover": "7716373512637795592.jpg",
       "observedDate": "2026-12-11",
-      "rank": 189
+      "rank": 201
     },
     {
       "id": "7715085203957353758",
-      "rank": 190,
+      "rank": 202,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "#verysuncharger #tiktokshopholidayhaul",
@@ -4044,7 +4296,7 @@
     },
     {
       "id": "7716452116461669662",
-      "rank": 191,
+      "rank": 203,
       "category": "car-electronics",
       "categoryLabel": "车载电子",
       "title": "This is why we have log books. . . . .",
@@ -4064,8 +4316,29 @@
       "observedDate": "2026-12-11"
     },
     {
+      "id": "7715848332018552078",
+      "region": "US",
+      "title": "Si estabas esperando para comprártela, échale un vistazo al precio en el carrito. 👀✨ El precio y las",
+      "caption": "Si estabas esperando para comprártela, échale un vistazo al precio en el carrito. 👀✨ El precio y las promociones pueden variar. #LEDMask #Skincare #BeautyFinds #TikTokShopFinds #holidayfinds",
+      "author": "@lennajimenezdelat",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 86235,
+      "sales": 21,
+      "gmv": 1469,
+      "likes": 196,
+      "duration": 33,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@lennajimenezdelat/video/7715848332018552078",
+      "cover": "7715848332018552078.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 204
+    },
+    {
       "id": "7715975118526172447",
-      "rank": 192,
+      "rank": 205,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "#tiktokshop #paratiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii",
@@ -4086,7 +4359,7 @@
     },
     {
       "id": "7715623285416889630",
-      "rank": 193,
+      "rank": 206,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "Mornings be rough boo i been outta school 😂🫩",
@@ -4107,7 +4380,7 @@
     },
     {
       "id": "7715079992790535454",
-      "rank": 194,
+      "rank": 207,
       "category": "car-electronics",
       "categoryLabel": "车载电子",
       "title": "What a more perfect time then Christmas to get someone who owns a side by side a Apple CarPl…",
@@ -4128,7 +4401,7 @@
     },
     {
       "id": "7715378893737200926",
-      "rank": 195,
+      "rank": 208,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "This charging station works perfectly in the bedroom. 🔋Grabbed it at a great sale price!",
@@ -4149,7 +4422,7 @@
     },
     {
       "id": "7716009721483840781",
-      "rank": 196,
+      "rank": 209,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "#viral #fortnite #relatable",
@@ -4170,7 +4443,7 @@
     },
     {
       "id": "7715272482223131917",
-      "rank": 197,
+      "rank": 210,
       "category": "oral",
       "categoryLabel": "鼻腔与口腔护理",
       "title": "#TikTokShop #dientes #teeth",
@@ -4191,7 +4464,7 @@
     },
     {
       "id": "7715253232435465485",
-      "rank": 198,
+      "rank": 211,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "Up your fast food game 😌😌😌",
@@ -4212,7 +4485,7 @@
     },
     {
       "id": "7715203004797865246",
-      "rank": 199,
+      "rank": 212,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "@hmmkenya 的带货视频",
@@ -4232,8 +4505,29 @@
       "observedDate": "2026-12-11"
     },
     {
+      "id": "7715248154639093006",
+      "region": "US",
+      "title": "¿Te faltan uno o dos dientes? ¡Descubre una opción hecha para ti!#smileseek #missingtooth #tooth #ti",
+      "caption": "¿Te faltan uno o dos dientes? ¡Descubre una opción hecha para ti!#smileseek #missingtooth #tooth #tiktokshop #tiktokshopholidayhaul",
+      "author": "@smileseek7",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 70932,
+      "sales": 14,
+      "gmv": 4664,
+      "likes": 894,
+      "duration": 16,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@smileseek7/video/7715248154639093006",
+      "cover": "7715248154639093006.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 213
+    },
+    {
       "id": "7715717972953713950",
-      "rank": 200,
+      "rank": 214,
       "category": "car-electronics",
       "categoryLabel": "车载电子",
       "title": "I wish I knew this sooner",
@@ -4271,11 +4565,11 @@
       "url": "https://www.tiktok.com/@magicjohn.japan/video/7714895747535097140",
       "cover": "7714895747535097140.jpg",
       "observedDate": "2026-12-11",
-      "rank": 201
+      "rank": 215
     },
     {
       "id": "7714814829436914975",
-      "rank": 202,
+      "rank": 216,
       "category": "car-electronics",
       "categoryLabel": "车载电子",
       "title": "La importancia de una cámara en el carro",
@@ -4296,7 +4590,7 @@
     },
     {
       "id": "7715983953756163341",
-      "rank": 203,
+      "rank": 217,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "This phone case is sooooo cute omgggg",
@@ -4317,7 +4611,7 @@
     },
     {
       "id": "7715175107374615838",
-      "rank": 204,
+      "rank": 218,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "📱🔋 ¡Protege tu teléfono y manténlo siempre cargado! 😍 Este increíble phone case incluye una…",
@@ -4338,7 +4632,7 @@
     },
     {
       "id": "7715713110819998990",
-      "rank": 205,
+      "rank": 219,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "#phonecase",
@@ -4376,11 +4670,32 @@
       "url": "https://www.tiktok.com/@sora19958/video/7716893944876895496",
       "cover": "7716893944876895496.jpg",
       "observedDate": "2026-12-11",
-      "rank": 206
+      "rank": 220
+    },
+    {
+      "id": "7715823583787781406",
+      "region": "US",
+      "title": "#missingteeth #toothless #dentalimplant @SMILESEEK",
+      "caption": "#missingteeth #toothless #dentalimplant @SMILESEEK",
+      "author": "@fave_finds4you",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 63993,
+      "sales": 10,
+      "gmv": 2940,
+      "likes": 216,
+      "duration": 79,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@fave_finds4you/video/7715823583787781406",
+      "cover": "7715823583787781406.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 221
     },
     {
       "id": "7716426460302445854",
-      "rank": 207,
+      "rank": 222,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "#fypシ #content #lighting",
@@ -4401,7 +4716,7 @@
     },
     {
       "id": "7714742838851833119",
-      "rank": 208,
+      "rank": 223,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "¿No sabes qué fundas elegir para tu auto? ¡Esta temporada hazlo fácil con AUTOYOUTH Complete…",
@@ -4422,7 +4737,7 @@
     },
     {
       "id": "7714745080501832973",
-      "rank": 209,
+      "rank": 224,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "#carheater #CarAccessories #WinterCar #CarDefroster #TikTokShopFinds #tiktokshop",
@@ -4442,8 +4757,29 @@
       "observedDate": "2026-12-10"
     },
     {
+      "id": "7715449851856686350",
+      "region": "US",
+      "title": "#grillz #hiphopstyle #teethgrillz #tiktokshop #fyp",
+      "caption": "#grillz #hiphopstyle #teethgrillz #tiktokshop #fyp",
+      "author": "@lvy952711",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 62208,
+      "sales": 10,
+      "gmv": 144,
+      "likes": 383,
+      "duration": 21,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@lvy952711/video/7715449851856686350",
+      "cover": "7715449851856686350.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 225
+    },
+    {
       "id": "7714857526197538061",
-      "rank": 210,
+      "rank": 226,
       "category": "car-electronics",
       "categoryLabel": "车载电子",
       "title": "#wirelesscarplay",
@@ -4464,7 +4800,7 @@
     },
     {
       "id": "7715517761824312606",
-      "rank": 211,
+      "rank": 227,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "Best purchase ever tbh",
@@ -4485,7 +4821,7 @@
     },
     {
       "id": "7715267570844060942",
-      "rank": 212,
+      "rank": 228,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "and Bens",
@@ -4506,7 +4842,7 @@
     },
     {
       "id": "7715387740363181343",
-      "rank": 213,
+      "rank": 229,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "Funda magnética mate traslúcida de calidad premium para el iPhone 18 Pro.",
@@ -4527,7 +4863,7 @@
     },
     {
       "id": "7716506454630436110",
-      "rank": 214,
+      "rank": 230,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "Omg 🤣",
@@ -4548,7 +4884,7 @@
     },
     {
       "id": "7716080473415404830",
-      "rank": 215,
+      "rank": 231,
       "category": "car-electronics",
       "categoryLabel": "车载电子",
       "title": "Don’t make the same mistake I did",
@@ -4569,7 +4905,7 @@
     },
     {
       "id": "7715664145776987405",
-      "rank": 216,
+      "rank": 232,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "I’m in looooooooooooove 😭    🎭",
@@ -4590,7 +4926,7 @@
     },
     {
       "id": "7714990630048468254",
-      "rank": 217,
+      "rank": 233,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "#phonecase#cutephonecase#girlythings",
@@ -4611,7 +4947,7 @@
     },
     {
       "id": "7716363119466941710",
-      "rank": 218,
+      "rank": 234,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "Stand tall with Haiti always",
@@ -4632,7 +4968,7 @@
     },
     {
       "id": "7715832782726958349",
-      "rank": 219,
+      "rank": 235,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "#ttshop",
@@ -4653,7 +4989,7 @@
     },
     {
       "id": "7716326441570389261",
-      "rank": 220,
+      "rank": 236,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "@legendaryjit 的带货视频",
@@ -4674,7 +5010,7 @@
     },
     {
       "id": "7715664431874657550",
-      "rank": 221,
+      "rank": 237,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "@shopwithpoof 的带货视频",
@@ -4695,7 +5031,7 @@
     },
     {
       "id": "7716026190485671198",
-      "rank": 222,
+      "rank": 238,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "@legendaryjit 的带货视频",
@@ -4716,7 +5052,7 @@
     },
     {
       "id": "7715601336951262494",
-      "rank": 223,
+      "rank": 239,
       "category": "car-electronics",
       "categoryLabel": "车载电子",
       "title": "#fyp #carplay #wirlesscarplay",
@@ -4737,7 +5073,7 @@
     },
     {
       "id": "7715082910121872653",
-      "rank": 224,
+      "rank": 240,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "You say you’re locked in for GTA 6… but your phone case says otherwise 😭🎮👀",
@@ -4748,7 +5084,7 @@
       "gmv": 71,
       "duration": 43,
       "url": "https://www.tiktok.com/@dxnnydolphin/video/7715082910121872653",
-      "cover": null,
+      "cover": "7715082910121872653.jpg",
       "region": "US",
       "likes": 659,
       "publishedDate": "2026-12-03",
@@ -4773,13 +5109,13 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@laserglowofficial/video/7717454468995894542",
-      "cover": null,
+      "cover": "7717454468995894542.jpg",
       "observedDate": "2026-12-11",
-      "rank": 225
+      "rank": 241
     },
     {
       "id": "7715078676001426718",
-      "rank": 226,
+      "rank": 242,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "Three Adjustable Joints, 360° Rotation! Endless Angles! This Phone Mount Goes Almost Anywher…",
@@ -4790,7 +5126,7 @@
       "gmv": 78,
       "duration": 31,
       "url": "https://www.tiktok.com/@jdttrihxc/video/7715078676001426718",
-      "cover": null,
+      "cover": "7715078676001426718.jpg",
       "region": "US",
       "likes": 90,
       "publishedDate": "2026-12-03",
@@ -4800,7 +5136,7 @@
     },
     {
       "id": "7716082585725701389",
-      "rank": 227,
+      "rank": 243,
       "category": "car-electronics",
       "categoryLabel": "车载电子",
       "title": "Gamechanger for your car",
@@ -4821,7 +5157,7 @@
     },
     {
       "id": "7714946833549757709",
-      "rank": 228,
+      "rank": 244,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "Clip and go !!! This car mount works on every car interior spot#dealsforyoudays",
@@ -4832,7 +5168,7 @@
       "gmv": 0,
       "duration": 49,
       "url": "https://www.tiktok.com/@summerbreeze556/video/7714946833549757709",
-      "cover": null,
+      "cover": "7714946833549757709.jpg",
       "region": "US",
       "likes": 53,
       "publishedDate": "2026-12-03",
@@ -4842,7 +5178,7 @@
     },
     {
       "id": "7716281963211984141",
-      "rank": 229,
+      "rank": 245,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "#iphonecase #cutephonecases #lily #coquetteaesthetic #girlythings",
@@ -4863,7 +5199,7 @@
     },
     {
       "id": "7716871189490142494",
-      "rank": 230,
+      "rank": 246,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "Do you want one?",
@@ -4884,7 +5220,7 @@
     },
     {
       "id": "7716073965084511501",
-      "rank": 231,
+      "rank": 247,
       "category": "car-electronics",
       "categoryLabel": "车载电子",
       "title": "#carplay #carplayadapter #wirelesscarplay",
@@ -4905,7 +5241,7 @@
     },
     {
       "id": "7714894563927674125",
-      "rank": 232,
+      "rank": 248,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "Easy to carry, Snap to charge.🔝       yt",
@@ -4916,7 +5252,7 @@
       "gmv": 0,
       "duration": 16,
       "url": "https://www.tiktok.com/@caseethyus/video/7714894563927674125",
-      "cover": null,
+      "cover": "7714894563927674125.jpg",
       "region": "US",
       "likes": 320,
       "publishedDate": "2026-12-03",
@@ -4926,7 +5262,7 @@
     },
     {
       "id": "7715597652917751071",
-      "rank": 233,
+      "rank": 249,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "Look! so cute strawberry squishy",
@@ -4937,7 +5273,7 @@
       "gmv": 1669,
       "duration": 12,
       "url": "https://www.tiktok.com/@mosstonic3/video/7715597652917751071",
-      "cover": null,
+      "cover": "7715597652917751071.jpg",
       "region": "US",
       "likes": 147,
       "publishedDate": "2026-12-05",
@@ -4947,7 +5283,7 @@
     },
     {
       "id": "7715297655726820638",
-      "rank": 234,
+      "rank": 250,
       "category": "car-electronics",
       "categoryLabel": "车载电子",
       "title": "Me and Lily were so excited.",
@@ -4968,7 +5304,7 @@
     },
     {
       "id": "7715687550463036685",
-      "rank": 235,
+      "rank": 251,
       "category": "car-electronics",
       "categoryLabel": "车载电子",
       "title": "This is what your not supposed to do",
@@ -4989,7 +5325,7 @@
     },
     {
       "id": "7716165848339172639",
-      "rank": 236,
+      "rank": 252,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "📱🔥 ¡Esta funda multifuncional tiene de todo! Protección para la cámara, soporte integrado y…",
@@ -5010,7 +5346,7 @@
     },
     {
       "id": "7715232098013039903",
-      "rank": 237,
+      "rank": 253,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "economizaras mucho dinero al año#tiktokshopchristmas     @maryybelita",
@@ -5031,7 +5367,7 @@
     },
     {
       "id": "7715392798479912205",
-      "rank": 238,
+      "rank": 254,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "Era este peligroso",
@@ -5052,7 +5388,7 @@
     },
     {
       "id": "7715440650728099103",
-      "rank": 239,
+      "rank": 255,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "I waited until Black Friday to stock up on these mini chargers, and now I've got one in ever…",
@@ -5073,7 +5409,7 @@
     },
     {
       "id": "7715048008324517150",
-      "rank": 240,
+      "rank": 256,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "I waited for Black Friday to stock up on these tiny chargers, and now I have one for every b…",
@@ -5084,7 +5420,7 @@
       "gmv": 2509,
       "duration": 30,
       "url": "https://www.tiktok.com/@gylwwcxb/video/7715048008324517150",
-      "cover": null,
+      "cover": "7715048008324517150.jpg",
       "region": "US",
       "likes": 355,
       "publishedDate": "2026-12-03",
@@ -5094,7 +5430,7 @@
     },
     {
       "id": "7715381247169547534",
-      "rank": 241,
+      "rank": 257,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "📲✨ Say goodbye to tangled cables! This wireless charger is all you need 🔋💨 🔋",
@@ -5132,11 +5468,11 @@
       "url": "https://www.tiktok.com/@nanananagichan/video/7717275941352803604",
       "cover": "7717275941352803604.jpg",
       "observedDate": "2026-12-11",
-      "rank": 242
+      "rank": 258
     },
     {
       "id": "7714853084236631310",
-      "rank": 243,
+      "rank": 259,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "#phonecase #siliconephonecase #navyblue",
@@ -5147,7 +5483,7 @@
       "gmv": 438,
       "duration": 5,
       "url": "https://www.tiktok.com/@anvaniiy/video/7714853084236631310",
-      "cover": null,
+      "cover": "7714853084236631310.jpg",
       "region": "US",
       "likes": 1533,
       "publishedDate": "2026-12-03",
@@ -5157,7 +5493,7 @@
     },
     {
       "id": "7716397279476780302",
-      "rank": 244,
+      "rank": 260,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "you’re welcome",
@@ -5178,7 +5514,7 @@
     },
     {
       "id": "7714281794442448158",
-      "rank": 245,
+      "rank": 261,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "🎁Too funny to leave off your list 😂",
@@ -5189,7 +5525,7 @@
       "gmv": 0,
       "duration": 10,
       "url": "https://www.tiktok.com/@dreamcreator.us/video/7714281794442448158",
-      "cover": null,
+      "cover": "7714281794442448158.jpg",
       "region": "US",
       "likes": 1413,
       "publishedDate": "2026-12-03",
@@ -5199,7 +5535,7 @@
     },
     {
       "id": "7715961532013645069",
-      "rank": 246,
+      "rank": 262,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "He needs it and you know it",
@@ -5220,7 +5556,7 @@
     },
     {
       "id": "7715663569546743053",
-      "rank": 247,
+      "rank": 263,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "Hood Stone Guard",
@@ -5240,8 +5576,50 @@
       "observedDate": "2026-12-11"
     },
     {
+      "id": "7715661030784781581",
+      "region": "US",
+      "title": "Only case you need #phonecase #sup #tiktokshopfinds #iphone #case",
+      "caption": "Only case you need #phonecase #sup #tiktokshopfinds #iphone #case",
+      "author": "@shop.i50",
+      "category": "phone-case",
+      "categoryLabel": "手机壳",
+      "views": 45583,
+      "sales": 18,
+      "gmv": 266,
+      "likes": 191,
+      "duration": 9,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@shop.i50/video/7715661030784781581",
+      "cover": "7715661030784781581.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 264
+    },
+    {
+      "id": "7715587547635715358",
+      "region": "US",
+      "title": "You don’t need a camera crew or expensive equipment to start creating content! This little phone hol",
+      "caption": "You don’t need a camera crew or expensive equipment to start creating content! This little phone holder makes capturing different angles and filming hands-free so much easier. Stop propping your phone up against random kitchen appliances. 😂 Linked in my TikTok Shop! 🛒 #ContentCreatorTips #BehindTheScenes #FoodContentCreator #TikTokShopFinds #ContentCreationTools",
+      "author": "@eatwithlee_",
+      "category": "mobile",
+      "categoryLabel": "手机配件",
+      "views": 44721,
+      "sales": 0,
+      "gmv": 0,
+      "likes": 161,
+      "duration": 10,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@eatwithlee_/video/7715587547635715358",
+      "cover": "7715587547635715358.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 265
+    },
+    {
       "id": "7715826202102992158",
-      "rank": 248,
+      "rank": 266,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "He needs it and you know it",
@@ -5262,7 +5640,7 @@
     },
     {
       "id": "7715348422244551966",
-      "rank": 249,
+      "rank": 267,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "Ultra personalized phone case gift",
@@ -5283,7 +5661,7 @@
     },
     {
       "id": "7716398620093795615",
-      "rank": 250,
+      "rank": 268,
       "category": "car-interior",
       "categoryLabel": "汽车内饰配件",
       "title": "🔥🚙 ¡Renueva el interior de tu Jeep Grand Cherokee 2014-2015 con este elegante kit de moldura…",
@@ -5304,7 +5682,7 @@
     },
     {
       "id": "7714967805048687885",
-      "rank": 251,
+      "rank": 269,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "#ledlights #led #lights",
@@ -5325,7 +5703,7 @@
     },
     {
       "id": "7716417320255589646",
-      "rank": 252,
+      "rank": 270,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "i need everything fawn print 🦌🪽      lace fawn deer print affordable vintage coquette shabby…",
@@ -5346,7 +5724,7 @@
     },
     {
       "id": "7715766028575296799",
-      "rank": 253,
+      "rank": 271,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "Shockproof Magnetic Case with Slide Camera Lens Protector For Samsung Galaxy S26S25S24S23Ult…",
@@ -5367,7 +5745,7 @@
     },
     {
       "id": "7715116094016605454",
-      "rank": 254,
+      "rank": 272,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "This IPhone case is 🔥🔥😮‍💨",
@@ -5388,7 +5766,7 @@
     },
     {
       "id": "7716203482721553694",
-      "rank": 255,
+      "rank": 273,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "A Christmas Gift They'll Actually Use Every Day!",
@@ -5426,11 +5804,11 @@
       "url": "https://www.tiktok.com/@nimaso_jp/video/7715360495292681473",
       "cover": "7715360495292681473.jpg",
       "observedDate": "2026-12-11",
-      "rank": 256
+      "rank": 274
     },
     {
       "id": "7715107071120674078",
-      "rank": 257,
+      "rank": 275,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "@stormididit 的带货视频",
@@ -5451,7 +5829,7 @@
     },
     {
       "id": "7716548609730219294",
-      "rank": 258,
+      "rank": 276,
       "category": "mobile",
       "categoryLabel": "手机配件",
       "title": "Me encanta que también se convierta en soporte para mi celular#phonestand  #TikTokShopHolida…",
@@ -5489,11 +5867,11 @@
       "url": "https://www.tiktok.com/@taku_takkun_/video/7715039984180268306",
       "cover": "7715039984180268306.jpg",
       "observedDate": "2026-12-11",
-      "rank": 259
+      "rank": 277
     },
     {
       "id": "7715579299348139277",
-      "rank": 260,
+      "rank": 278,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "dream case🦢",
@@ -5514,7 +5892,7 @@
     },
     {
       "id": "7716070174767598878",
-      "rank": 261,
+      "rank": 279,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "Guatemala Patriotic Design.",
@@ -5535,7 +5913,7 @@
     },
     {
       "id": "7715901876725615886",
-      "rank": 262,
+      "rank": 280,
       "category": "phone-case",
       "categoryLabel": "手机壳",
       "title": "Chalino phone case 🔥",
@@ -5573,11 +5951,32 @@
       "url": "https://www.tiktok.com/@kotodamania_cotodaman/video/7715566351535934740",
       "cover": "7715566351535934740.jpg",
       "observedDate": "2026-12-11",
-      "rank": 263
+      "rank": 281
+    },
+    {
+      "id": "7715533348478651678",
+      "region": "US",
+      "title": "#iphone18promax",
+      "caption": "#iphone18promax",
+      "author": "@hope.tesfa7",
+      "category": "mobile",
+      "categoryLabel": "手机配件",
+      "views": 37834,
+      "sales": 10,
+      "gmv": 267,
+      "likes": 295,
+      "duration": 10,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@hope.tesfa7/video/7715533348478651678",
+      "cover": "7715533348478651678.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 282
     },
     {
       "id": "7715128572519779614",
-      "rank": 264,
+      "rank": 283,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "A little turquoise for your next road trip 🩵",
@@ -5597,8 +5996,29 @@
       "observedDate": "2026-12-11"
     },
     {
+      "id": "7715553539916827934",
+      "region": "US",
+      "title": "Tuff phone case #tiktokshop #fashiontiktok #iphone #phonecase #case",
+      "caption": "Tuff phone case #tiktokshop #fashiontiktok #iphone #phonecase #case",
+      "author": "@tlvn.lmb",
+      "category": "phone-case",
+      "categoryLabel": "手机壳",
+      "views": 36054,
+      "sales": 8,
+      "gmv": 85,
+      "likes": 151,
+      "duration": 15,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@tlvn.lmb/video/7715553539916827934",
+      "cover": "7715553539916827934.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 284
+    },
+    {
       "id": "7716264362771483934",
-      "rank": 265,
+      "rank": 285,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "For all your large totes get the large organizer 🤎",
@@ -5616,6 +6036,69 @@
       "isAd": false,
       "isAI": false,
       "observedDate": "2026-12-11"
+    },
+    {
+      "id": "7715378574093585684",
+      "region": "JP",
+      "title": "#マジックジョン #トクトクSALE #FoundOnTikTokShop #福袋",
+      "caption": "#マジックジョン #トクトクSALE #FoundOnTikTokShop #福袋",
+      "author": "@magicjohn.japan",
+      "category": "mobile",
+      "categoryLabel": "手机配件",
+      "views": 29664,
+      "sales": 2,
+      "gmv": 95,
+      "likes": 144,
+      "duration": 58,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@magicjohn.japan/video/7715378574093585684",
+      "cover": "7715378574093585684.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 286
+    },
+    {
+      "id": "7715850260756712710",
+      "region": "JP",
+      "title": "めちゃくちゃかって良かったナンバーワンのへあケア商品🫶🩷 #ヘアケアアイテム",
+      "caption": "めちゃくちゃかって良かったナンバーワンのへあケア商品🫶🩷 #ヘアケアアイテム",
+      "author": "@cocosuke.yu",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 29545,
+      "sales": 4,
+      "gmv": 277,
+      "likes": 34,
+      "duration": 41,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@cocosuke.yu/video/7715850260756712710",
+      "cover": "7715850260756712710.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 287
+    },
+    {
+      "id": "7715447045191896350",
+      "region": "US",
+      "title": "Ilumina tu espacio y crea un ambiente espectacular! 🌈✨ ✨ ¡Dale vida a tu espacio con estas luces RGB",
+      "caption": "Ilumina tu espacio y crea un ambiente espectacular! 🌈✨ ✨ ¡Dale vida a tu espacio con estas luces RGB! 🌈 Ideales para gaming, decorar tu habitación, sincronizar con tu música y crear el ambiente perfecto para tus videos. 🎮🎶 ¡Un regalo original para estas fiestas! #RGBLights #GamingSetup #RoomDecor #HolidayGifts #ContentCreator",
+      "author": "@yanaisyticktockshop",
+      "category": "power",
+      "categoryLabel": "通用数码配件",
+      "views": 28667,
+      "sales": 0,
+      "gmv": 0,
+      "likes": 85,
+      "duration": 38,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@yanaisyticktockshop/video/7715447045191896350",
+      "cover": "7715447045191896350.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 288
     },
     {
       "id": "7715317090613267720",
@@ -5636,7 +6119,7 @@
       "url": "https://www.tiktok.com/@saki0507live/video/7715317090613267720",
       "cover": "7715317090613267720.jpg",
       "observedDate": "2026-12-11",
-      "rank": 266
+      "rank": 289
     },
     {
       "id": "7716341446940347668",
@@ -5657,11 +6140,11 @@
       "url": "https://www.tiktok.com/@kinoteck/video/7716341446940347668",
       "cover": "7716341446940347668.jpg",
       "observedDate": "2026-12-11",
-      "rank": 267
+      "rank": 290
     },
     {
       "id": "7715094570823994655",
-      "rank": 268,
+      "rank": 291,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "No more purses falling over or getting squished together! 😍 The adjustable dividers let you…",
@@ -5681,8 +6164,29 @@
       "observedDate": "2026-12-10"
     },
     {
+      "id": "7715765551884193031",
+      "region": "JP",
+      "title": "この価格は安すぎるだろ🔥TikTokでバズってる話題の超音波アイロンで自宅で髪質改善してみない？年末SALEでお得に買えちゃうし頑張った自分へのご褒美にも良いよね！気になってた人は黄色いボタンから今す",
+      "caption": "この価格は安すぎるだろ🔥TikTokでバズってる話題の超音波アイロンで自宅で髪質改善してみない？年末SALEでお得に買えちゃうし頑張った自分へのご褒美にも良いよね！気になってた人は黄色いボタンから今すぐチェック！#超音波アイロン#髪質改善 #ヘアケア#メデュラ#トクトク大感謝祭",
+      "author": "@kami.labo",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 23099,
+      "sales": 11,
+      "gmv": 973,
+      "likes": 14,
+      "duration": 28,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@kami.labo/video/7715765551884193031",
+      "cover": "7715765551884193031.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 292
+    },
+    {
       "id": "7715166294990998797",
-      "rank": 269,
+      "rank": 293,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "Don't wait until your Wi-Fi goes down to think about a backup! The ECOVOX portable Wi-Fi hot…",
@@ -5702,8 +6206,50 @@
       "observedDate": "2026-12-11"
     },
     {
+      "id": "7715845936299166983",
+      "region": "JP",
+      "title": "ゴゴスマで紹介されたらしい😳 しかも今安くなってる！！スマホ見ながらポスポスするだけで気持ちいいからみんな使ってみて！ マイクロカレント搭載やし移動中とかにやるのもおすすめ︎︎👍🏻︎︎ #SALONI",
+      "caption": "ゴゴスマで紹介されたらしい😳 しかも今安くなってる！！スマホ見ながらポスポスするだけで気持ちいいからみんな使ってみて！ マイクロカレント搭載やし移動中とかにやるのもおすすめ︎︎👍🏻︎︎ #SALONIA #フェイスポインター #ポスポス #フェイスライン #垢抜けじゅん",
+      "author": "@jun_styleup",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 22105,
+      "sales": 19,
+      "gmv": 1184,
+      "likes": 34,
+      "duration": 25,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@jun_styleup/video/7715845936299166983",
+      "cover": "7715845936299166983.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 294
+    },
+    {
+      "id": "7715742295575842069",
+      "region": "JP",
+      "title": "爆安セールきたあああああ❣️ 今の時代充電ないとしんどいよね… 携帯、IQOS、PC、イヤホン… チャージスポットは使えないのもあるし なかなかないし… もう自分でモバイルは持っておこう😍 #モバイル",
+      "caption": "爆安セールきたあああああ❣️ 今の時代充電ないとしんどいよね… 携帯、IQOS、PC、イヤホン… チャージスポットは使えないのもあるし なかなかないし… もう自分でモバイルは持っておこう😍 #モバイルバッテリー #充電器 #充電難民 #モバ充",
+      "author": "@syoukai_chan",
+      "category": "mobile",
+      "categoryLabel": "手机配件",
+      "views": 22099,
+      "sales": 9,
+      "gmv": 203,
+      "likes": 12,
+      "duration": 28,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@syoukai_chan/video/7715742295575842069",
+      "cover": "7715742295575842069.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 295
+    },
+    {
       "id": "7714807173498359071",
-      "rank": 270,
+      "rank": 296,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "Skip the airport SIM lines and messy data plans. 🌍✈️ ECOVOX is a pocket-sized router with bu…",
@@ -5724,7 +6270,7 @@
     },
     {
       "id": "7715445938105404702",
-      "rank": 271,
+      "rank": 297,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "✨ ¡Dale vida a tu espacio con estas luces RGB! 🌈 Ideales para gaming, decorar tu habitación,…",
@@ -5744,8 +6290,29 @@
       "observedDate": "2026-12-11"
     },
     {
+      "id": "7715629936211561746",
+      "region": "JP",
+      "title": "ブラックフライデーセール開催中！在庫がなくなる前にリンクをクリックしてゲットしよう！christmas #christmasgifts #tiktokshopblackfriday #blackfri",
+      "caption": "ブラックフライデーセール開催中！在庫がなくなる前にリンクをクリックしてゲットしよう！christmas #christmasgifts #tiktokshopblackfriday #blackfriday #caraccessories",
+      "author": "@joytutus.jp",
+      "category": "mobile",
+      "categoryLabel": "手机配件",
+      "views": 21310,
+      "sales": 20,
+      "gmv": 287,
+      "likes": 39,
+      "duration": 30,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@joytutus.jp/video/7715629936211561746",
+      "cover": "7715629936211561746.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 298
+    },
+    {
       "id": "7714520211340135694",
-      "rank": 272,
+      "rank": 299,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "Mini @TELFAR Bag Charm/Wallet 💕",
@@ -5766,7 +6333,7 @@
     },
     {
       "id": "7715071836966620446",
-      "rank": 273,
+      "rank": 300,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "@PORTLAND LEATHER GOODS",
@@ -5784,6 +6351,27 @@
       "isAd": true,
       "isAI": false,
       "observedDate": "2026-12-10"
+    },
+    {
+      "id": "7715665889345031432",
+      "region": "JP",
+      "title": "今指毛見てみ？身だしなみ整えましょう。めっちゃ簡単に剃れるし全身いけるからめっちゃいい！引っかかりもないしおすすめです︎︎！ #enchenallab #電動シェーバー #身だしなみ #シェーバー #",
+      "caption": "今指毛見てみ？身だしなみ整えましょう。めっちゃ簡単に剃れるし全身いけるからめっちゃいい！引っかかりもないしおすすめです︎︎！ #enchenallab #電動シェーバー #身だしなみ #シェーバー #垢抜けじゅん",
+      "author": "@jun_styleup",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 18544,
+      "sales": 13,
+      "gmv": 260,
+      "likes": 26,
+      "duration": 18,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@jun_styleup/video/7715665889345031432",
+      "cover": "7715665889345031432.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 301
     },
     {
       "id": "7715682489628445973",
@@ -5804,11 +6392,11 @@
       "url": "https://www.tiktok.com/@hana.diet40kg/video/7715682489628445973",
       "cover": "7715682489628445973.jpg",
       "observedDate": "2026-12-11",
-      "rank": 274
+      "rank": 302
     },
     {
       "id": "7714848226892959007",
-      "rank": 275,
+      "rank": 303,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "it makes watching studio choom so satisfying",
@@ -5846,11 +6434,32 @@
       "url": "https://www.tiktok.com/@muchiko_room/video/7716194004248939784",
       "cover": "7716194004248939784.jpg",
       "observedDate": "2026-12-11",
-      "rank": 276
+      "rank": 304
+    },
+    {
+      "id": "7715644070902680852",
+      "region": "JP",
+      "title": "↑↑↑リンクから購入⭕️ #TikTokShop #ugreen #大感謝祭 #福袋 #スターレイル限定版",
+      "caption": "↑↑↑リンクから購入⭕️ #TikTokShop #ugreen #大感謝祭 #福袋 #スターレイル限定版",
+      "author": "@_cyun6",
+      "category": "mobile",
+      "categoryLabel": "手机配件",
+      "views": 16101,
+      "sales": 2,
+      "gmv": 169,
+      "likes": 21,
+      "duration": 63,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@_cyun6/video/7715644070902680852",
+      "cover": "7715644070902680852.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 305
     },
     {
       "id": "7715389649249701133",
-      "rank": 277,
+      "rank": 306,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "800 Lumen EDC Flashlight with Laser, UV Light & Igniter — Best Everyday Carry Light for Camping",
@@ -5870,6 +6479,27 @@
       "observedDate": "2026-12-11"
     },
     {
+      "id": "7715688653183257877",
+      "region": "JP",
+      "title": "ရှိသမျှအမွှေးတွေ1 မိနစ်နဲ့ သန့်ရှင်းပြောင်✨ ရိတ်ရတာလွယ်၊ အသားမနာ💯ဒီလိုစက်လေးတစ်လုံးတော့ရှိထားသင့်တယ်",
+      "caption": "ရှိသမျှအမွှေးတွေ1 မိနစ်နဲ့ သန့်ရှင်းပြောင်✨ ရိတ်ရတာလွယ်၊ အသားမနာ💯ဒီလိုစက်လေးတစ်လုံးတော့ရှိထားသင့်တယ်နော်အားသွင်းကြိုးပါတစ်ခါဝယ်မပျက်မချင်းသုံးပဲ🥰@Enchenal Lab PersonalCare #အမွှေးရိတ်စက် #deliveryfree🚚📦 #tiktokshopinjapan",
+      "author": "@bae_mai21",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 15329,
+      "sales": 6,
+      "gmv": 120,
+      "likes": 43,
+      "duration": 51,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@bae_mai21/video/7715688653183257877",
+      "cover": "7715688653183257877.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 307
+    },
+    {
       "id": "7717220191293164813",
       "region": "US",
       "title": "Have you picked out your Christmas gift yet?🎄 #WirelessCharger #ChristmasGifts #NewYearsEve #TikTokS",
@@ -5886,9 +6516,9 @@
       "isAd": true,
       "isAI": false,
       "url": "https://www.tiktok.com/@dy238811/video/7717220191293164813",
-      "cover": null,
+      "cover": "7717220191293164813.jpg",
       "observedDate": "2026-12-11",
-      "rank": 278
+      "rank": 308
     },
     {
       "id": "7716130676659064071",
@@ -5909,11 +6539,32 @@
       "url": "https://www.tiktok.com/@rilly_cosme/video/7716130676659064071",
       "cover": "7716130676659064071.jpg",
       "observedDate": "2026-12-11",
-      "rank": 279
+      "rank": 309
+    },
+    {
+      "id": "7715806086053268756",
+      "region": "JP",
+      "title": "UGREENスマホリング#トクトクセール",
+      "caption": "UGREENスマホリング#トクトクセール",
+      "author": "@okawari0123",
+      "category": "mobile",
+      "categoryLabel": "手机配件",
+      "views": 14245,
+      "sales": 33,
+      "gmv": 390,
+      "likes": 12,
+      "duration": 90,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@okawari0123/video/7715806086053268756",
+      "cover": "7715806086053268756.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 310
     },
     {
       "id": "7714810192768027935",
-      "rank": 280,
+      "rank": 311,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "Skip the airport SIM card scramble and get online instantly the moment you land. 🌍 The ECOVO…",
@@ -5933,6 +6584,27 @@
       "observedDate": "2026-12-10"
     },
     {
+      "id": "7715363296727043349",
+      "region": "JP",
+      "title": "新しいiPhone、届いた瞬間から守りたいならケースも先に準備！#冬支度 #冬小物 #秋冬コーデ #casekoo #iphoneケース",
+      "caption": "新しいiPhone、届いた瞬間から守りたいならケースも先に準備！#冬支度 #冬小物 #秋冬コーデ #casekoo #iphoneケース",
+      "author": "@casekoojp",
+      "category": "phone-case",
+      "categoryLabel": "手机壳",
+      "views": 13605,
+      "sales": 3,
+      "gmv": 80,
+      "likes": 6,
+      "duration": 31,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@casekoojp/video/7715363296727043349",
+      "cover": "7715363296727043349.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 312
+    },
+    {
       "id": "7717385889097321759",
       "region": "US",
       "title": "My favorite!!",
@@ -5949,13 +6621,13 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@kripapateljoshi/video/7717385889097321759",
-      "cover": null,
+      "cover": "7717385889097321759.jpg",
       "observedDate": "2026-12-11",
-      "rank": 281
+      "rank": 313
     },
     {
       "id": "7716194448174075166",
-      "rank": 282,
+      "rank": 314,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "Putting together a refillable propane setup for your camp stove? This adapter has a glow-in-…",
@@ -5976,7 +6648,7 @@
     },
     {
       "id": "7714954332151549197",
-      "rank": 283,
+      "rank": 315,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "Protect your ps5 from overheating with a ps5 cooling fan!!",
@@ -5987,7 +6659,7 @@
       "gmv": 430,
       "duration": 25,
       "url": "https://www.tiktok.com/@btllsshlashes/video/7714954332151549197",
-      "cover": null,
+      "cover": "7714954332151549197.jpg",
       "region": "US",
       "likes": 30,
       "publishedDate": "2026-12-03",
@@ -5997,7 +6669,7 @@
     },
     {
       "id": "7715772654493453599",
-      "rank": 284,
+      "rank": 316,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "Este punto de acceso Wi-Fi portátil me permite mantenerme conectado en cualquier lugar cuand…",
@@ -6017,8 +6689,50 @@
       "observedDate": "2026-12-11"
     },
     {
+      "id": "7715745567288184071",
+      "region": "JP",
+      "title": "もうすぐクリスマス。デート途中に前髪割れたりありえんウネリした時のためにこれ一つ持っとき！ コードレスで持ち運びできるから、カバンにひとつ入れとくだけで良い。 お得なうちに見てみて！ #ヘアアイロン ",
+      "caption": "もうすぐクリスマス。デート途中に前髪割れたりありえんウネリした時のためにこれ一つ持っとき！ コードレスで持ち運びできるから、カバンにひとつ入れとくだけで良い。 お得なうちに見てみて！ #ヘアアイロン #ヘアセット #クリスマス #TikTokショップ #TikTokショップこれ買い",
+      "author": "@moto_koibito_sub",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 12245,
+      "sales": 4,
+      "gmv": 235,
+      "likes": 16,
+      "duration": 43,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@moto_koibito_sub/video/7715745567288184071",
+      "cover": "7715745567288184071.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 317
+    },
+    {
+      "id": "7715347372854856966",
+      "region": "JP",
+      "title": "#マジックジョン #強化ガラスフィルム #トクトクSALE #FoundOnTikTokShop",
+      "caption": "#マジックジョン #強化ガラスフィルム #トクトクSALE #FoundOnTikTokShop",
+      "author": "@magicjohn_tamao",
+      "category": "mobile",
+      "categoryLabel": "手机配件",
+      "views": 12136,
+      "sales": 6,
+      "gmv": 61,
+      "likes": 17,
+      "duration": 73,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@magicjohn_tamao/video/7715347372854856966",
+      "cover": "7715347372854856966.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 318
+    },
+    {
       "id": "7715776785945759007",
-      "rank": 285,
+      "rank": 319,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "Cozy in one second flat 🎄 a flickering flame-effect lamp that projects snowflakes, Santa, re…",
@@ -6039,7 +6753,7 @@
     },
     {
       "id": "7714757187892940063",
-      "rank": 286,
+      "rank": 320,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "@PORTLAND LEATHER GOODS",
@@ -6050,7 +6764,7 @@
       "gmv": 247,
       "duration": 46,
       "url": "https://www.tiktok.com/@aliciajoleentoo/video/7714757187892940063",
-      "cover": null,
+      "cover": "7714757187892940063.jpg",
       "region": "US",
       "likes": 43,
       "publishedDate": "2026-12-03",
@@ -6060,7 +6774,7 @@
     },
     {
       "id": "7716392121946672414",
-      "rank": 287,
+      "rank": 321,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "@PORTLAND LEATHER GOODS",
@@ -6081,7 +6795,7 @@
     },
     {
       "id": "7716384025832639757",
-      "rank": 288,
+      "rank": 322,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "must have for any medium or large sized tote!",
@@ -6119,11 +6833,32 @@
       "url": "https://www.tiktok.com/@saki0507live/video/7715348342552726802",
       "cover": "7715348342552726802.jpg",
       "observedDate": "2026-12-11",
-      "rank": 289
+      "rank": 323
+    },
+    {
+      "id": "7715380152481664277",
+      "region": "JP",
+      "title": "#マジックジョン #トクトクSALE #FoundOnTikTokShop #強化ガラスフィルム",
+      "caption": "#マジックジョン #トクトクSALE #FoundOnTikTokShop #強化ガラスフィルム",
+      "author": "@magicjohn.japan",
+      "category": "mobile",
+      "categoryLabel": "手机配件",
+      "views": 10182,
+      "sales": 1,
+      "gmv": 19,
+      "likes": 37,
+      "duration": 81,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@magicjohn.japan/video/7715380152481664277",
+      "cover": "7715380152481664277.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 324
     },
     {
       "id": "7716119708390526222",
-      "rank": 290,
+      "rank": 325,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "#ledlights #led #leds",
@@ -6144,7 +6879,7 @@
     },
     {
       "id": "7715499280508783903",
-      "rank": 291,
+      "rank": 326,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "@stormididit 的带货视频",
@@ -6165,7 +6900,7 @@
     },
     {
       "id": "7715386702306561294",
-      "rank": 292,
+      "rank": 327,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "Work & study online hassle-free 💻 Covers every corner of your house, such a cost-saver essen…",
@@ -6186,7 +6921,7 @@
     },
     {
       "id": "7713665621325565214",
-      "rank": 293,
+      "rank": 328,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "meow",
@@ -6206,8 +6941,50 @@
       "observedDate": "2026-12-11"
     },
     {
+      "id": "7715394118431608116",
+      "region": "JP",
+      "title": "毛量が多い人こそ、ムダ毛ケアを習慣に！🔥 #トクトク大感謝祭 #男磨き#メンズ脱毛#ブラックフライデー #トクトクSALE",
+      "caption": "毛量が多い人こそ、ムダ毛ケアを習慣に！🔥 #トクトク大感謝祭 #男磨き#メンズ脱毛#ブラックフライデー #トクトクSALE",
+      "author": "@manspotjp",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 9246,
+      "sales": 5,
+      "gmv": 85,
+      "likes": 7,
+      "duration": 26,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@manspotjp/video/7715394118431608116",
+      "cover": "7715394118431608116.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 329
+    },
+    {
+      "id": "7715651128498605320",
+      "region": "JP",
+      "title": "質問返答！！まだセール終わってない！！機内持ち込みOKのヒートブラシオススメです！！左下から！！#ヒートブラシ#アイロン#コードレスヘアアイロン#機内持ち込み#セール",
+      "caption": "質問返答！！まだセール終わってない！！機内持ち込みOKのヒートブラシオススメです！！左下から！！#ヒートブラシ#アイロン#コードレスヘアアイロン#機内持ち込み#セール",
+      "author": "@to__mo__ki",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 9104,
+      "sales": 19,
+      "gmv": 676,
+      "likes": 25,
+      "duration": 45,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@to__mo__ki/video/7715651128498605320",
+      "cover": "7715651128498605320.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 330
+    },
+    {
       "id": "7714855113629764877",
-      "rank": 294,
+      "rank": 331,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "The 18” Aluminum Spike Chains are back in stock!! ⭐️Gold Spikes 🩶Silver Spikes 🌑Gunmetal Spikes",
@@ -6218,7 +6995,7 @@
       "gmv": 1036,
       "duration": 19,
       "url": "https://www.tiktok.com/@thegoldblush/video/7714855113629764877",
-      "cover": null,
+      "cover": "7714855113629764877.jpg",
       "region": "US",
       "likes": 53,
       "publishedDate": "2026-12-03",
@@ -6227,8 +7004,71 @@
       "observedDate": "2026-12-10"
     },
     {
+      "id": "7715710748546141447",
+      "region": "JP",
+      "title": "iPhone約5回分いけるのに、この手のひらサイズ🔋 ケーブル内蔵やからカバンの中もごちゃごちゃしない 22.5Wの急速充電・3台同時・PSEマーク付きで、カラーは4色 今なら1000円台！自分のアカ",
+      "caption": "iPhone約5回分いけるのに、この手のひらサイズ🔋 ケーブル内蔵やからカバンの中もごちゃごちゃしない 22.5Wの急速充電・3台同時・PSEマーク付きで、カラーは4色 今なら1000円台！自分のアカウントだといくらか左下からチェックしてみて ※価格・クーポンは投稿時点の情報です ※人によって異なる場合があります #モバイルバッテリー #便利グッズ #充電器 #大容量 #tiktokショップこれ買い",
+      "author": "@shuuu_simplelife",
+      "category": "mobile",
+      "categoryLabel": "手机配件",
+      "views": 8240,
+      "sales": 5,
+      "gmv": 17,
+      "likes": 5,
+      "duration": 31,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@shuuu_simplelife/video/7715710748546141447",
+      "cover": "7715710748546141447.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 332
+    },
+    {
+      "id": "7715379143608634644",
+      "region": "JP",
+      "title": "#マジックジョン #トクトクSALE #FoundOnTikTokShop #車載ホルダー",
+      "caption": "#マジックジョン #トクトクSALE #FoundOnTikTokShop #車載ホルダー",
+      "author": "@magicjohn.japan",
+      "category": "mobile",
+      "categoryLabel": "手机配件",
+      "views": 8238,
+      "sales": 8,
+      "gmv": 212,
+      "likes": 23,
+      "duration": 43,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@magicjohn.japan/video/7715379143608634644",
+      "cover": "7715379143608634644.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 333
+    },
+    {
+      "id": "7715643688801602837",
+      "region": "JP",
+      "title": "サイズが選べる巻き取り充電器⚡ iPhone 18 Proが20分で約50%までいくらしい （※実測条件で変わります） 俺のは45W、スマホ中心ならこれで十分かも。 @UGREEN Japan 公式 ",
+      "caption": "サイズが選べる巻き取り充電器⚡ iPhone 18 Proが20分で約50%までいくらしい （※実測条件で変わります） 俺のは45W、スマホ中心ならこれで十分かも。 @UGREEN Japan 公式 #ショップを始めました #TikTokShop #充電器 #iphone #商品紹介",
+      "author": "@skypicks7",
+      "category": "mobile",
+      "categoryLabel": "手机配件",
+      "views": 8008,
+      "sales": 22,
+      "gmv": 733,
+      "likes": 7,
+      "duration": 30,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@skypicks7/video/7715643688801602837",
+      "cover": "7715643688801602837.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 334
+    },
+    {
       "id": "7715627459965766943",
-      "rank": 295,
+      "rank": 335,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "Lo amo💕",
@@ -6248,8 +7088,29 @@
       "observedDate": "2026-12-11"
     },
     {
+      "id": "7715643590948424978",
+      "region": "JP",
+      "title": "Ốp xinh giá hời chỉ 700円, còn được tặng kính cường lực nữa 😍📱 #iPhoneケース #スマホケース #iPhoneアクセサリー #ốpđi",
+      "caption": "Ốp xinh giá hời chỉ 700円, còn được tặng kính cường lực nữa 😍📱 #iPhoneケース #スマホケース #iPhoneアクセサリー #ốpđiệnthoại #TikTokShopJapan",
+      "author": "@yuriyuri19_40",
+      "category": "phone-case",
+      "categoryLabel": "手机壳",
+      "views": 7605,
+      "sales": 11,
+      "gmv": 56,
+      "likes": 22,
+      "duration": 23,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@yuriyuri19_40/video/7715643590948424978",
+      "cover": "7715643590948424978.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 336
+    },
+    {
       "id": "7715636296940604685",
-      "rank": 296,
+      "rank": 337,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "#parati #apoyo #tiktokshop #fyp #chisme",
@@ -6270,7 +7131,7 @@
     },
     {
       "id": "7715397674157083935",
-      "rank": 297,
+      "rank": 338,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "Getting ready, doing your hair, or finishing your skincare? 💕 Keep this little fan nearby an…",
@@ -6291,7 +7152,7 @@
     },
     {
       "id": "7715572431926201630",
-      "rank": 298,
+      "rank": 339,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "Respuesta a @tonchis🫦 bolsa organozadora de limpieza 🧼🫧🧽 . . .",
@@ -6312,7 +7173,7 @@
     },
     {
       "id": "7715180319632149774",
-      "rank": 299,
+      "rank": 340,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "what’re you hoping to find in your stocking",
@@ -6333,7 +7194,7 @@
     },
     {
       "id": "7716265319949471007",
-      "rank": 300,
+      "rank": 341,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "Baterias de Lithium Philips 3 voltios      @Philips Battery Store",
@@ -6353,6 +7214,48 @@
       "observedDate": "2026-12-11"
     },
     {
+      "id": "7715382074852658453",
+      "region": "JP",
+      "title": "#マジックジョン #トクトクSALE #FoundOnTikTokShop #強化ガラスフィルム",
+      "caption": "#マジックジョン #トクトクSALE #FoundOnTikTokShop #強化ガラスフィルム",
+      "author": "@magicjohn.japan",
+      "category": "mobile",
+      "categoryLabel": "手机配件",
+      "views": 6664,
+      "sales": 11,
+      "gmv": 57,
+      "likes": 17,
+      "duration": 110,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@magicjohn.japan/video/7715382074852658453",
+      "cover": "7715382074852658453.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 342
+    },
+    {
+      "id": "7715508965747985684",
+      "region": "JP",
+      "title": "手を使わず動画をスクロール✨多機能スマホリモコン#リモコン #遠隔操作 #タップ機 #オートクリッカー #便利グッズ",
+      "caption": "手を使わず動画をスクロール✨多機能スマホリモコン#リモコン #遠隔操作 #タップ機 #オートクリッカー #便利グッズ",
+      "author": "@user32276074404",
+      "category": "mobile",
+      "categoryLabel": "手机配件",
+      "views": 6428,
+      "sales": 7,
+      "gmv": 40,
+      "likes": 24,
+      "duration": 13,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@user32276074404/video/7715508965747985684",
+      "cover": "7715508965747985684.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 343
+    },
+    {
       "id": "7717342233552260373",
       "region": "JP",
       "title": "シンプル好きは絶対にこれ買って！！左下のリンクからお得に買えるよー✨✨#スマホケース#casekoo #iPhoneケース#おすすめ#シンプル",
@@ -6369,13 +7272,13 @@
       "isAd": true,
       "isAI": false,
       "url": "https://www.tiktok.com/@dy24my/video/7717342233552260373",
-      "cover": null,
+      "cover": "7717342233552260373.jpg",
       "observedDate": "2026-12-11",
-      "rank": 301
+      "rank": 344
     },
     {
       "id": "7714737317092543758",
-      "rank": 302,
+      "rank": 345,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "Obsessed 🤩",
@@ -6386,7 +7289,7 @@
       "gmv": 0,
       "duration": 5,
       "url": "https://www.tiktok.com/@dairysbasail/video/7714737317092543758",
-      "cover": null,
+      "cover": "7714737317092543758.jpg",
       "region": "US",
       "likes": 39,
       "publishedDate": "2026-12-03",
@@ -6396,7 +7299,7 @@
     },
     {
       "id": "7715595802055314702",
-      "rank": 303,
+      "rank": 346,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "Squishy",
@@ -6416,6 +7319,27 @@
       "observedDate": "2026-12-11"
     },
     {
+      "id": "7715380658020846868",
+      "region": "JP",
+      "title": "#マジックジョン #トクトクSALE #FoundOnTikTokShop #強化ガラスフィルム",
+      "caption": "#マジックジョン #トクトクSALE #FoundOnTikTokShop #強化ガラスフィルム",
+      "author": "@magicjohn.japan",
+      "category": "mobile",
+      "categoryLabel": "手机配件",
+      "views": 6230,
+      "sales": 6,
+      "gmv": 115,
+      "likes": 18,
+      "duration": 54,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@magicjohn.japan/video/7715380658020846868",
+      "cover": "7715380658020846868.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 347
+    },
+    {
       "id": "7717432846700383501",
       "region": "US",
       "title": "@marielayroberto 的带货视频",
@@ -6432,13 +7356,13 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@marielayroberto/video/7717432846700383501",
-      "cover": null,
+      "cover": "7717432846700383501.jpg",
       "observedDate": "2026-12-11",
-      "rank": 304
+      "rank": 348
     },
     {
       "id": "7715489667587558669",
-      "rank": 305,
+      "rank": 349,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "Replying to @Talisa Meanwhile, I paid FULL PRICE! 🤣 My little baby Telfar is still one of my…",
@@ -6458,6 +7382,27 @@
       "observedDate": "2026-12-11"
     },
     {
+      "id": "7715376538342165767",
+      "region": "JP",
+      "title": "🔋 UGREENがとんでもない充電器を出してきた！ これ、充電ケーブルが本体に内蔵されてるんです！ ✅ 最大100Wの高出力 ✅ 約75cmの巻き取り式USB-Cケーブル ✅ 最大4台同時充電 ✅ U",
+      "caption": "🔋 UGREENがとんでもない充電器を出してきた！ これ、充電ケーブルが本体に内蔵されてるんです！ ✅ 最大100Wの高出力 ✅ 約75cmの巻き取り式USB-Cケーブル ✅ 最大4台同時充電 ✅ USB-C×3＋USB-A×1 ✅ ノートPCの急速充電にも対応 ✅ コンパクトで持ち運びも便利 ケーブルを引っ張って、使い終わったら巻き取るだけ！ デスクの配線もスッキリ✨ 旅行や出張で充電器を何個も持ち歩いている人にもおすすめ！ 🛒 左下の黄色いバッグから最新価格をチェック！ #UGREEN #急速充電器 #ガジェット #便利グッズ #充電器",
+      "author": "@tiktokshop.hacker",
+      "category": "mobile",
+      "categoryLabel": "手机配件",
+      "views": 6168,
+      "sales": 16,
+      "gmv": 397,
+      "likes": 4,
+      "duration": 18,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@tiktokshop.hacker/video/7715376538342165767",
+      "cover": "7715376538342165767.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 350
+    },
+    {
       "id": "7717396486354521375",
       "region": "US",
       "title": "Les dejé las 3 linked en el carrito #iphonecases #iphone18promax #velvetcaviar",
@@ -6474,9 +7419,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@lazsiari81/video/7717396486354521375",
-      "cover": null,
+      "cover": "7717396486354521375.jpg",
       "observedDate": "2026-12-11",
-      "rank": 306
+      "rank": 351
     },
     {
       "id": "7717451333825039629",
@@ -6495,9 +7440,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@madeandtaylored/video/7717451333825039629",
-      "cover": null,
+      "cover": "7717451333825039629.jpg",
       "observedDate": "2026-12-11",
-      "rank": 307
+      "rank": 352
     },
     {
       "id": "7716602754780777748",
@@ -6518,7 +7463,28 @@
       "url": "https://www.tiktok.com/@tu.vin.phap.hoa/video/7716602754780777748",
       "cover": "7716602754780777748.jpg",
       "observedDate": "2026-12-11",
-      "rank": 308
+      "rank": 353
+    },
+    {
+      "id": "7715394448175140102",
+      "region": "JP",
+      "title": "まだ、充電されるだけのケーブル使ってるの？ ケータイをダメにするから、ちゃんとケーブルを見直した方がいいよ😒👍🏻 #充電器 #急速充電 #充電ケーブル #コスパ最強 #便利グッズ",
+      "caption": "まだ、充電されるだけのケーブル使ってるの？ ケータイをダメにするから、ちゃんとケーブルを見直した方がいいよ😒👍🏻 #充電器 #急速充電 #充電ケーブル #コスパ最強 #便利グッズ",
+      "author": "@cmjp370",
+      "category": "mobile",
+      "categoryLabel": "手机配件",
+      "views": 5971,
+      "sales": 11,
+      "gmv": 76,
+      "likes": 26,
+      "duration": 38,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@cmjp370/video/7715394448175140102",
+      "cover": "7715394448175140102.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 354
     },
     {
       "id": "7717258166416821505",
@@ -6537,9 +7503,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@magicjohn_tamao/video/7717258166416821505",
-      "cover": null,
+      "cover": "7717258166416821505.jpg",
       "observedDate": "2026-12-11",
-      "rank": 309
+      "rank": 355
     },
     {
       "id": "7715869637820435720",
@@ -6560,11 +7526,11 @@
       "url": "https://www.tiktok.com/@kurastore/video/7715869637820435720",
       "cover": "7715869637820435720.jpg",
       "observedDate": "2026-12-11",
-      "rank": 310
+      "rank": 356
     },
     {
       "id": "7716457035465903373",
-      "rank": 311,
+      "rank": 357,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "#leds #led #ledlight #ledlights",
@@ -6585,7 +7551,7 @@
     },
     {
       "id": "7715610853541809422",
-      "rank": 312,
+      "rank": 358,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "🤶These 4 limited edition charms are too good to miss out on! They are limited editions, so o…",
@@ -6606,7 +7572,7 @@
     },
     {
       "id": "7715861212524743950",
-      "rank": 313,
+      "rank": 359,
       "category": "bag-accessories",
       "categoryLabel": "箱包配件",
       "title": "The cutest little cat backpack bag charm!",
@@ -6627,7 +7593,7 @@
     },
     {
       "id": "7714862221251104013",
-      "rank": 314,
+      "rank": 360,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "Pocket-sized WiFi for 100+ countries",
@@ -6638,7 +7604,7 @@
       "gmv": 140,
       "duration": 29,
       "url": "https://www.tiktok.com/@favpickrj/video/7714862221251104013",
-      "cover": null,
+      "cover": "7714862221251104013.jpg",
       "region": "US",
       "likes": 13,
       "publishedDate": "2026-12-03",
@@ -6648,7 +7614,7 @@
     },
     {
       "id": "7715264293096131853",
-      "rank": 315,
+      "rank": 361,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "Ditch the monthly hotspot bill and stop draining your phone's battery sharing data. The ECOV…",
@@ -6668,8 +7634,29 @@
       "observedDate": "2026-12-11"
     },
     {
+      "id": "7715770643769249032",
+      "region": "JP",
+      "title": "#ブラシ型ヘアアイロン#ヒートブラシ 持ち歩きに便利✨✨コロンとした見た目も可愛い❤️カラーも可愛い❤️#medulla#TikTokShopこれ買い #PR",
+      "caption": "#ブラシ型ヘアアイロン#ヒートブラシ 持ち歩きに便利✨✨コロンとした見た目も可愛い❤️カラーも可愛い❤️#medulla#TikTokShopこれ買い #PR",
+      "author": "@miki_aromawine",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 5038,
+      "sales": 3,
+      "gmv": 207,
+      "likes": 16,
+      "duration": 22,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@miki_aromawine/video/7715770643769249032",
+      "cover": "7715770643769249032.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 362
+    },
+    {
       "id": "7715241895412206861",
-      "rank": 316,
+      "rank": 363,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "Durable LPG Gas Propane Refill Adapter with PVC Build, Metal Ball Valve, Glow-in-Dark Read G…",
@@ -6689,8 +7676,29 @@
       "observedDate": "2026-12-11"
     },
     {
+      "id": "7715634150442568961",
+      "region": "JP",
+      "title": "Máy triệt râu triệt long #TikTokShop #datsirone #tiepthilienket #tiepthilienkettikokshop",
+      "caption": "Máy triệt râu triệt long #TikTokShop #datsirone #tiepthilienket #tiepthilienkettikokshop",
+      "author": "@datsiro27",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 4966,
+      "sales": 0,
+      "gmv": 0,
+      "likes": 9,
+      "duration": 57,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@datsiro27/video/7715634150442568961",
+      "cover": "7715634150442568961.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 364
+    },
+    {
       "id": "7715091106777550094",
-      "rank": 317,
+      "rank": 365,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "Tired of your ps5 slim getting too hot? This fan fixes it.",
@@ -6701,7 +7709,7 @@
       "gmv": 271,
       "duration": 21,
       "url": "https://www.tiktok.com/@btllsshlashes/video/7715091106777550094",
-      "cover": null,
+      "cover": "7715091106777550094.jpg",
       "region": "US",
       "likes": 25,
       "publishedDate": "2026-12-03",
@@ -6711,7 +7719,7 @@
     },
     {
       "id": "7714806785093143838",
-      "rank": 318,
+      "rank": 366,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "Skip the airport SIM hunt every time you land. The ECOVOX pocket Wi-Fi comes with a built-in…",
@@ -6747,9 +7755,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@jeremylancetx/video/7717374632248085791",
-      "cover": null,
+      "cover": "7717374632248085791.jpg",
       "observedDate": "2026-12-11",
-      "rank": 319
+      "rank": 367
     },
     {
       "id": "7715210340228746548",
@@ -6770,11 +7778,11 @@
       "url": "https://www.tiktok.com/@kinoteck/video/7715210340228746548",
       "cover": "7715210340228746548.jpg",
       "observedDate": "2026-12-11",
-      "rank": 320
+      "rank": 368
     },
     {
       "id": "7714808412839693582",
-      "rank": 321,
+      "rank": 369,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "Tired of sketchy hotel Wi-Fi or forcing everyone to share your phone hotspot? 📶 This pocket-…",
@@ -6785,7 +7793,7 @@
       "gmv": 420,
       "duration": 42,
       "url": "https://www.tiktok.com/@travelwifi0/video/7714808412839693582",
-      "cover": null,
+      "cover": "7714808412839693582.jpg",
       "region": "US",
       "likes": 13,
       "publishedDate": "2026-12-03",
@@ -6794,8 +7802,71 @@
       "observedDate": "2026-12-10"
     },
     {
+      "id": "7715644507135413522",
+      "region": "JP",
+      "title": "身体が硬い人にぜひ知ってほしいアイテム！ GACKTさんプロデュースのエクストラクッション🔥 傾斜と振動でストレッチをサポートしてくれるから、開脚が苦手な人にもおすすめ！ #PR #GACKTキレイプ",
+      "caption": "身体が硬い人にぜひ知ってほしいアイテム！ GACKTさんプロデュースのエクストラクッション🔥 傾斜と振動でストレッチをサポートしてくれるから、開脚が苦手な人にもおすすめ！ #PR #GACKTキレイプロジェクト #エクストラクッション #EXTRACUSHION",
+      "author": "@jun_styleup",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 4274,
+      "sales": 0,
+      "gmv": 0,
+      "likes": 24,
+      "duration": 19,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@jun_styleup/video/7715644507135413522",
+      "cover": "7715644507135413522.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 370
+    },
+    {
+      "id": "7715692369378659602",
+      "region": "JP",
+      "title": "なんこれ❗️手軽にヘッドスパのマシンです‼️被って電源入れるだけお手軽リラクゼーション🤩自分へのご褒美や大切な人へのプレゼントにも🎁最適 ニップラックスチルメット #トクトク大感謝祭 #トクトクSAL",
+      "caption": "なんこれ❗️手軽にヘッドスパのマシンです‼️被って電源入れるだけお手軽リラクゼーション🤩自分へのご褒美や大切な人へのプレゼントにも🎁最適 ニップラックスチルメット #トクトク大感謝祭 #トクトクSALE #リラクゼーション #癒し #マッサージ @NIPLUX",
+      "author": "@595chjay",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 4263,
+      "sales": 6,
+      "gmv": 607,
+      "likes": 7,
+      "duration": 34,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@595chjay/video/7715692369378659602",
+      "cover": "7715692369378659602.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 371
+    },
+    {
+      "id": "7715795850470952193",
+      "region": "JP",
+      "title": "👍💕#japan #TikTokShop",
+      "caption": "👍💕#japan #TikTokShop",
+      "author": "@sykz999",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 4198,
+      "sales": 1,
+      "gmv": 25,
+      "likes": 34,
+      "duration": 23,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@sykz999/video/7715795850470952193",
+      "cover": "7715795850470952193.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 372
+    },
+    {
       "id": "7714894025567866143",
-      "rank": 322,
+      "rank": 373,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "How to Fix PS5 Slim Overheating? This External Cooler Works Perfectly",
@@ -6806,7 +7877,7 @@
       "gmv": 271,
       "duration": 18,
       "url": "https://www.tiktok.com/@jetminest/video/7714894025567866143",
-      "cover": null,
+      "cover": "7714894025567866143.jpg",
       "region": "US",
       "likes": 17,
       "publishedDate": "2026-12-03",
@@ -6816,7 +7887,7 @@
     },
     {
       "id": "7715991544838376734",
-      "rank": 323,
+      "rank": 374,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "One accessory I added to my PS5 Slim setup 🎮",
@@ -6837,7 +7908,7 @@
     },
     {
       "id": "7715086609569287438",
-      "rank": 324,
+      "rank": 375,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "This is a much better way to get propane",
@@ -6858,7 +7929,7 @@
     },
     {
       "id": "7715640883059625246",
-      "rank": 325,
+      "rank": 376,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "#propaneadapter #propanerefilladapter #propanerefill #propane #refilladapter",
@@ -6879,7 +7950,7 @@
     },
     {
       "id": "7715290992865316110",
-      "rank": 326,
+      "rank": 377,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "LED Makeup Mirror",
@@ -6915,13 +7986,13 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@funnycaseyaya/video/7717340326603558175",
-      "cover": null,
+      "cover": "7717340326603558175.jpg",
       "observedDate": "2026-12-11",
-      "rank": 327
+      "rank": 378
     },
     {
       "id": "7715728600959290654",
-      "rank": 328,
+      "rank": 379,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "Turns out the console also needs extra cooling help",
@@ -6941,6 +8012,27 @@
       "observedDate": "2026-12-11"
     },
     {
+      "id": "7715718323110972690",
+      "region": "JP",
+      "title": "ヒゲのお手入れ、これ1台で簡単に！ #ヒゲトリマー #電動シェーバー #メンズ美容 #身だしなみ #便利グッズ",
+      "caption": "ヒゲのお手入れ、これ1台で簡単に！ #ヒゲトリマー #電動シェーバー #メンズ美容 #身だしなみ #便利グッズ",
+      "author": "@maneki_akio",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 3638,
+      "sales": 8,
+      "gmv": 104,
+      "likes": 4,
+      "duration": 16,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@maneki_akio/video/7715718323110972690",
+      "cover": "7715718323110972690.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 380
+    },
+    {
       "id": "7717266898613701919",
       "region": "US",
       "title": "Envío exprés sin esperas: recibe tu protector ONEFISH en tiempo récord. Comenta “PRIVACY” si necesit",
@@ -6957,9 +8049,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@onefish.proteccion/video/7717266898613701919",
-      "cover": null,
+      "cover": "7717266898613701919.jpg",
       "observedDate": "2026-12-11",
-      "rank": 329
+      "rank": 381
     },
     {
       "id": "7717394450363829534",
@@ -6978,9 +8070,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@siriuslysalem/video/7717394450363829534",
-      "cover": null,
+      "cover": "7717394450363829534.jpg",
       "observedDate": "2026-12-11",
-      "rank": 330
+      "rank": 382
     },
     {
       "id": "7717404607680449806",
@@ -6999,13 +8091,34 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@sandyyprz/video/7717404607680449806",
-      "cover": null,
+      "cover": "7717404607680449806.jpg",
       "observedDate": "2026-12-11",
-      "rank": 331
+      "rank": 383
+    },
+    {
+      "id": "7715677348342828306",
+      "region": "JP",
+      "title": "香水みたいだけど、これ実はお口のスプレー🫧 食後やコーヒーのあと、人と会う前にシュッ。 ノンアルコールで、ポーチに入れやすい20mL。見た目もかわいいから、持ち歩きたくなる☺️ #TikTokショップ",
+      "caption": "香水みたいだけど、これ実はお口のスプレー🫧 食後やコーヒーのあと、人と会う前にシュッ。 ノンアルコールで、ポーチに入れやすい20mL。見た目もかわいいから、持ち歩きたくなる☺️ #TikTokショップこれ買い #口臭ケア #お口の香水",
+      "author": "@poikatu_poi",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 3481,
+      "sales": 13,
+      "gmv": 28,
+      "likes": 20,
+      "duration": 25,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": true,
+      "url": "https://www.tiktok.com/@poikatu_poi/video/7715677348342828306",
+      "cover": "7715677348342828306.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 384
     },
     {
       "id": "7715423791207206158",
-      "rank": 332,
+      "rank": 385,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "^In love with my floor light bar. Linked in the orange cart🫶🏻",
@@ -7026,7 +8139,7 @@
     },
     {
       "id": "7715548098872806669",
-      "rank": 333,
+      "rank": 386,
       "category": "power",
       "categoryLabel": "通用数码配件",
       "title": "#light #lights #fyp #viral #foryou",
@@ -7046,6 +8159,27 @@
       "observedDate": "2026-12-11"
     },
     {
+      "id": "7715646181191240973",
+      "region": "US",
+      "title": "I wish I found this propane refill adapter sooner. Saves money every single refill season. #tiktoksh",
+      "caption": "I wish I found this propane refill adapter sooner. Saves money every single refill season. #tiktokshopholidayhaul #CampingHack #Propane #DIY #OutdoorLiving",
+      "author": "@mrchristhetech",
+      "category": "power",
+      "categoryLabel": "通用数码配件",
+      "views": 3428,
+      "sales": 4,
+      "gmv": 100,
+      "likes": 7,
+      "duration": 21,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@mrchristhetech/video/7715646181191240973",
+      "cover": "7715646181191240973.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 387
+    },
+    {
       "id": "7717497134655786254",
       "region": "US",
       "title": "literally my fav curler ever 😍🤌🏽 #haircurler #t3 #hair #lastlong",
@@ -7062,9 +8196,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@leilanii_02/video/7717497134655786254",
-      "cover": null,
+      "cover": "7717497134655786254.jpg",
       "observedDate": "2026-12-11",
-      "rank": 334
+      "rank": 388
     },
     {
       "id": "7717497817249434911",
@@ -7083,9 +8217,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@lapreciosaoficial_/video/7717497817249434911",
-      "cover": null,
+      "cover": "7717497817249434911.jpg",
       "observedDate": "2026-12-11",
-      "rank": 335
+      "rank": 389
     },
     {
       "id": "7717587476960922911",
@@ -7104,9 +8238,9 @@
       "isAd": true,
       "isAI": false,
       "url": "https://www.tiktok.com/@guywhotestsstuff/video/7717587476960922911",
-      "cover": null,
+      "cover": "7717587476960922911.jpg",
       "observedDate": "2026-12-11",
-      "rank": 336
+      "rank": 390
     },
     {
       "id": "7717256109324619009",
@@ -7125,9 +8259,30 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@magicjohn.japan/video/7717256109324619009",
-      "cover": null,
+      "cover": "7717256109324619009.jpg",
       "observedDate": "2026-12-11",
-      "rank": 337
+      "rank": 391
+    },
+    {
+      "id": "7715648438754364678",
+      "region": "JP",
+      "title": "Fast drying, easy styling! 😍💨 Make your daily hair care easier with GOOJODOQ ❤️ #GOOJODOQ #HairDryer",
+      "caption": "Fast drying, easy styling! 😍💨 Make your daily hair care easier with GOOJODOQ ❤️ #GOOJODOQ #HairDryer #HairCare #TikTokShop#foryoupage❤️❤️",
+      "author": "@poojaoli64",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 3001,
+      "sales": 0,
+      "gmv": 0,
+      "likes": 13,
+      "duration": 23,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@poojaoli64/video/7715648438754364678",
+      "cover": "7715648438754364678.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 392
     },
     {
       "id": "7717359775473847566",
@@ -7146,9 +8301,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@to0thlessqueen/video/7717359775473847566",
-      "cover": null,
+      "cover": "7717359775473847566.jpg",
       "observedDate": "2026-12-11",
-      "rank": 338
+      "rank": 393
     },
     {
       "id": "7717367075957640462",
@@ -7167,9 +8322,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@garyshopss/video/7717367075957640462",
-      "cover": null,
+      "cover": "7717367075957640462.jpg",
       "observedDate": "2026-12-11",
-      "rank": 339
+      "rank": 394
     },
     {
       "id": "7717473972564004127",
@@ -7188,9 +8343,93 @@
       "isAd": true,
       "isAI": false,
       "url": "https://www.tiktok.com/@lexx_masee1029/video/7717473972564004127",
-      "cover": null,
+      "cover": "7717473972564004127.jpg",
       "observedDate": "2026-12-11",
-      "rank": 340
+      "rank": 395
+    },
+    {
+      "id": "7715822987932421397",
+      "region": "JP",
+      "title": "💕#japan #TikTokShop #Remix",
+      "caption": "💕#japan #TikTokShop #Remix",
+      "author": "@sykz999",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 2798,
+      "sales": 7,
+      "gmv": 19,
+      "likes": 9,
+      "duration": 20,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": true,
+      "url": "https://www.tiktok.com/@sykz999/video/7715822987932421397",
+      "cover": "7715822987932421397.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 396
+    },
+    {
+      "id": "7715643629892635917",
+      "region": "US",
+      "title": "Stuffy bathroom, skincare wasted. Cool down first, glow up second ❄️ Skincare just feels better cool",
+      "caption": "Stuffy bathroom, skincare wasted. Cool down first, glow up second ❄️ Skincare just feels better cool—just try it.#TikTokShopHolidayHaul #coolhill #deskfan #portablefan #staycool",
+      "author": "@dealday_notes",
+      "category": "power",
+      "categoryLabel": "通用数码配件",
+      "views": 2719,
+      "sales": 4,
+      "gmv": 200,
+      "likes": 3,
+      "duration": 29,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@dealday_notes/video/7715643629892635917",
+      "cover": "7715643629892635917.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 397
+    },
+    {
+      "id": "7714903886535888149",
+      "region": "JP",
+      "title": "口臭い人必見です #PR #TikTokShop #TikTokShopこれ買い #ブレスケア #マウスウォッシュ",
+      "caption": "口臭い人必見です #PR #TikTokShop #TikTokShopこれ買い #ブレスケア #マウスウォッシュ",
+      "author": "@vivi_darako_beauty",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 2684,
+      "sales": 7,
+      "gmv": 148,
+      "likes": 12,
+      "duration": 41,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@vivi_darako_beauty/video/7714903886535888149",
+      "cover": "7714903886535888149.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 398
+    },
+    {
+      "id": "7715372684325981454",
+      "region": "US",
+      "title": "🎄 Still looking for a useful Christmas gift? I wish I found this propane refill adapter sooner 🔥 Sav",
+      "caption": "🎄 Still looking for a useful Christmas gift? I wish I found this propane refill adapter sooner 🔥 Saves money every single refill season. #CampingHack #Propane #TikTokShopHolidayHaul #DIYTools #BlackFriday",
+      "author": "@user5833168225214",
+      "category": "power",
+      "categoryLabel": "通用数码配件",
+      "views": 2639,
+      "sales": 4,
+      "gmv": 100,
+      "likes": 7,
+      "duration": 54,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@user5833168225214/video/7715372684325981454",
+      "cover": "7715372684325981454.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 399
     },
     {
       "id": "7716065145272716564",
@@ -7211,7 +8450,28 @@
       "url": "https://www.tiktok.com/@ziari810/video/7716065145272716564",
       "cover": "7716065145272716564.jpg",
       "observedDate": "2026-12-11",
-      "rank": 341
+      "rank": 400
+    },
+    {
+      "id": "7715811454187752722",
+      "region": "JP",
+      "title": "安い！安すぎる！切れ味も良くて鼻毛、眉毛、耳毛、髭も剃れる！ すぐ剃れるからこれはおすすめ！ 清潔感をあげよう！ #鼻毛 #眉毛 #鼻毛カッター #メンズ #FOCHIER",
+      "caption": "安い！安すぎる！切れ味も良くて鼻毛、眉毛、耳毛、髭も剃れる！ すぐ剃れるからこれはおすすめ！ 清潔感をあげよう！ #鼻毛 #眉毛 #鼻毛カッター #メンズ #FOCHIER",
+      "author": "@yumilove632",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 2611,
+      "sales": 9,
+      "gmv": 55,
+      "likes": 1,
+      "duration": 69,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@yumilove632/video/7715811454187752722",
+      "cover": "7715811454187752722.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 401
     },
     {
       "id": "7717386927837596941",
@@ -7230,9 +8490,30 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@therealtishaa/video/7717386927837596941",
-      "cover": null,
+      "cover": "7717386927837596941.jpg",
       "observedDate": "2026-12-11",
-      "rank": 342
+      "rank": 402
+    },
+    {
+      "id": "7715720222463757586",
+      "region": "JP",
+      "title": "挟んでボタンを押すだけで、ヘアセットした時みたいなぷりんとした巻き髪が完成するTYMOの自動カールアイロン💖 準備時間が短縮できて神アイテム✨ リンクからお得にゲットしてね！💕 @TYMO BEAUT",
+      "caption": "挟んでボタンを押すだけで、ヘアセットした時みたいなぷりんとした巻き髪が完成するTYMOの自動カールアイロン💖 準備時間が短縮できて神アイテム✨ リンクからお得にゲットしてね！💕 @TYMO BEAUTY JP #tymobeauty #自動カールアイロン #アイロン #ヘアアイロン #TikTokShopで見つけた",
+      "author": "@yunonkurashi",
+      "category": "care",
+      "categoryLabel": "个护电器",
+      "views": 2549,
+      "sales": 11,
+      "gmv": 791,
+      "likes": 3,
+      "duration": 31,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@yunonkurashi/video/7715720222463757586",
+      "cover": "7715720222463757586.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 403
     },
     {
       "id": "7715295522776517906",
@@ -7253,7 +8534,28 @@
       "url": "https://www.tiktok.com/@moyashi20260309/video/7715295522776517906",
       "cover": "7715295522776517906.jpg",
       "observedDate": "2026-12-11",
-      "rank": 343
+      "rank": 404
+    },
+    {
+      "id": "7714809399436463391",
+      "region": "US",
+      "title": "Stop lending your phone for travel data—this pocket hotspot gives you instant internet wherever you ",
+      "caption": "Stop lending your phone for travel data—this pocket hotspot gives you instant internet wherever you go. Connects seamlessly across 150 countries with zero SIM cards or contracts needed. Ideal for family road trips, hotel dead zones, and airport layovers. Click the yellow cart now to grab yours before stock runs out! ✈️🌍 #TravelGadgets #PocketWifi #RoadTripEssentials #TravelTech #GiftIdeas",
+      "author": "@travelwifi0",
+      "category": "power",
+      "categoryLabel": "通用数码配件",
+      "views": 2535,
+      "sales": 3,
+      "gmv": 210,
+      "likes": 12,
+      "duration": 46,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@travelwifi0/video/7714809399436463391",
+      "cover": "7714809399436463391.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 405
     },
     {
       "id": "7717511011011546398",
@@ -7272,9 +8574,9 @@
       "isAd": true,
       "isAI": false,
       "url": "https://www.tiktok.com/@erickasorto30/video/7717511011011546398",
-      "cover": null,
+      "cover": "7717511011011546398.jpg",
       "observedDate": "2026-12-11",
-      "rank": 344
+      "rank": 406
     },
     {
       "id": "7717387385289329950",
@@ -7293,9 +8595,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@kripapateljoshi/video/7717387385289329950",
-      "cover": null,
+      "cover": "7717387385289329950.jpg",
       "observedDate": "2026-12-11",
-      "rank": 345
+      "rank": 407
     },
     {
       "id": "7717372741434756383",
@@ -7314,9 +8616,93 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@jeremylancetx/video/7717372741434756383",
-      "cover": null,
+      "cover": "7717372741434756383.jpg",
       "observedDate": "2026-12-11",
-      "rank": 346
+      "rank": 408
+    },
+    {
+      "id": "7715496679922863391",
+      "region": "US",
+      "title": "#wifirouter #tiktokshopholidayhaul",
+      "caption": "#wifirouter #tiktokshopholidayhaul",
+      "author": "@andrestorousa",
+      "category": "power",
+      "categoryLabel": "通用数码配件",
+      "views": 2320,
+      "sales": 4,
+      "gmv": 280,
+      "likes": 4,
+      "duration": 15,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@andrestorousa/video/7715496679922863391",
+      "cover": "7715496679922863391.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 409
+    },
+    {
+      "id": "7715637489834200350",
+      "region": "US",
+      "title": "Esto evita que tu carro encienda.#cars #mexicanos #probador #reparación #cartips",
+      "caption": "Esto evita que tu carro encienda.#cars #mexicanos #probador #reparación #cartips",
+      "author": "@fitch.lena",
+      "category": "power",
+      "categoryLabel": "通用数码配件",
+      "views": 2288,
+      "sales": 2,
+      "gmv": 26,
+      "likes": 12,
+      "duration": 40,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@fitch.lena/video/7715637489834200350",
+      "cover": "7715637489834200350.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 410
+    },
+    {
+      "id": "7715649454015089950",
+      "region": "US",
+      "title": "For the dads who love camping, hiking, tailgating, and grilling year-round! This little propane refi",
+      "caption": "For the dads who love camping, hiking, tailgating, and grilling year-round! This little propane refill adapter is one of those handy gadgets that makes you wonder how you went without it. Comes with a valve and glow-in-the-dark gauge for visibility. Add this one to Dad's Christmas gift list! 🎄🔥 #ChristmasGiftIdeas #GiftForDad #OutdoorLife #CampingHacks #GrillMaster @Sol Luma",
+      "author": "@mowest96",
+      "category": "power",
+      "categoryLabel": "通用数码配件",
+      "views": 2275,
+      "sales": 4,
+      "gmv": 100,
+      "likes": 8,
+      "duration": 29,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@mowest96/video/7715649454015089950",
+      "cover": "7715649454015089950.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 411
+    },
+    {
+      "id": "7714808009280523551",
+      "region": "US",
+      "title": "Stop wasting time hunting for airport SIM cards before your flights. The ECOVOX pocket Wi‑Fi connect",
+      "caption": "Stop wasting time hunting for airport SIM cards before your flights. The ECOVOX pocket Wi‑Fi connects instantly with built‑in Cloud SIM tech, works globally, and has zero monthly fees—you just pay for the data you actually need. Signal stays rock solid even on remote trips, way better than a standard phone hotspot. Black Friday pricing is live right now. Click the yellow cart now! 📶🌍🛒 #TravelEssentials #PortableWiFi #BlackFridayDeals #TravelTech #SmartTraveler",
+      "author": "@travelwifi0",
+      "category": "power",
+      "categoryLabel": "通用数码配件",
+      "views": 2237,
+      "sales": 3,
+      "gmv": 210,
+      "likes": 13,
+      "duration": 37,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@travelwifi0/video/7714808009280523551",
+      "cover": "7714808009280523551.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 412
     },
     {
       "id": "7717302215270026527",
@@ -7335,9 +8721,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@luzk_ancha1990/video/7717302215270026527",
-      "cover": null,
+      "cover": "7717302215270026527.jpg",
       "observedDate": "2026-12-11",
-      "rank": 347
+      "rank": 413
     },
     {
       "id": "7714969372019658002",
@@ -7356,9 +8742,30 @@
       "isAd": true,
       "isAI": false,
       "url": "https://www.tiktok.com/@taku_takkun_/video/7714969372019658002",
-      "cover": null,
+      "cover": "7714969372019658002.jpg",
       "observedDate": "2026-12-11",
-      "rank": 348
+      "rank": 414
+    },
+    {
+      "id": "7715558884185738509",
+      "region": "US",
+      "title": "RGB LED lights. Sound activated for car, gaming setup and more #rgb #GamingSetup #tiktokmademebuyit ",
+      "caption": "RGB LED lights. Sound activated for car, gaming setup and more #rgb #GamingSetup #tiktokmademebuyit #Gift #autoaccessories",
+      "author": "@houseofbulldogz",
+      "category": "power",
+      "categoryLabel": "通用数码配件",
+      "views": 2089,
+      "sales": 0,
+      "gmv": 0,
+      "likes": 12,
+      "duration": 25,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@houseofbulldogz/video/7715558884185738509",
+      "cover": "7715558884185738509.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 415
     },
     {
       "id": "7717420428821581087",
@@ -7377,9 +8784,30 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@lilewatts/video/7717420428821581087",
-      "cover": null,
+      "cover": "7717420428821581087.jpg",
       "observedDate": "2026-12-11",
-      "rank": 349
+      "rank": 416
+    },
+    {
+      "id": "7715372885371637006",
+      "region": "US",
+      "title": "🎄 Still looking for a useful Christmas gift? I wish I found this propane refill adapter sooner 🔥 Sav",
+      "caption": "🎄 Still looking for a useful Christmas gift? I wish I found this propane refill adapter sooner 🔥 Saves money every single refill season. #CampingHack #Propane #TikTokShopHolidayHaul #DIYTools #BlackFriday",
+      "author": "@user5833168225214",
+      "category": "power",
+      "categoryLabel": "通用数码配件",
+      "views": 1992,
+      "sales": 1,
+      "gmv": 33,
+      "likes": 5,
+      "duration": 51,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@user5833168225214/video/7715372885371637006",
+      "cover": "7715372885371637006.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 417
     },
     {
       "id": "7717024030099770655",
@@ -7398,9 +8826,30 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@gurunanda.official/video/7717024030099770655",
-      "cover": null,
+      "cover": "7717024030099770655.jpg",
       "observedDate": "2026-12-11",
-      "rank": 350
+      "rank": 418
+    },
+    {
+      "id": "7715763913240972551",
+      "region": "JP",
+      "title": "जापानको お茶 पिउँदा पिउँदा पयालो भएको दाँतलाई सेतो बनाउने होइन त..!?😜😁##fypシ##foryou##日本##promotiktoks",
+      "caption": "जापानको お茶 पिउँदा पिउँदा पयालो भएको दाँतलाई सेतो बनाउने होइन त..!?😜😁##fypシ##foryou##日本##promotiktokshop##fypシ゚viral",
+      "author": "@paratimi08",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 1906,
+      "sales": 2,
+      "gmv": 10,
+      "likes": 26,
+      "duration": 21,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@paratimi08/video/7715763913240972551",
+      "cover": "7715763913240972551.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 419
     },
     {
       "id": "7717473628819852551",
@@ -7419,9 +8868,9 @@
       "isAd": true,
       "isAI": false,
       "url": "https://www.tiktok.com/@dhakal644/video/7717473628819852551",
-      "cover": null,
+      "cover": "7717473628819852551.jpg",
       "observedDate": "2026-12-11",
-      "rank": 351
+      "rank": 420
     },
     {
       "id": "7716949608676478239",
@@ -7440,9 +8889,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@luzk_ancha1990/video/7716949608676478239",
-      "cover": null,
+      "cover": "7716949608676478239.jpg",
       "observedDate": "2026-12-11",
-      "rank": 352
+      "rank": 421
     },
     {
       "id": "7717449333284588814",
@@ -7461,9 +8910,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@jaaliyahtv/video/7717449333284588814",
-      "cover": null,
+      "cover": "7717449333284588814.jpg",
       "observedDate": "2026-12-11",
-      "rank": 353
+      "rank": 422
     },
     {
       "id": "7717338206118612238",
@@ -7482,9 +8931,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@paradise.jayy/video/7717338206118612238",
-      "cover": null,
+      "cover": "7717338206118612238.jpg",
       "observedDate": "2026-12-11",
-      "rank": 354
+      "rank": 423
     },
     {
       "id": "7717259127344467230",
@@ -7503,9 +8952,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@user9519770010559/video/7717259127344467230",
-      "cover": null,
+      "cover": "7717259127344467230.jpg",
       "observedDate": "2026-12-11",
-      "rank": 355
+      "rank": 424
     },
     {
       "id": "7716720336129035572",
@@ -7526,7 +8975,28 @@
       "url": "https://www.tiktok.com/@p06430/video/7716720336129035572",
       "cover": "7716720336129035572.jpg",
       "observedDate": "2026-12-11",
-      "rank": 356
+      "rank": 425
+    },
+    {
+      "id": "7715716955084279060",
+      "region": "JP",
+      "title": "歯の黄ばみって高いお金払わないと、どうしようもないって思ってて絶望してたパパが、ホワイトニングシート使ってみたら、なんかだんだん元気出てきてて見てみたらこんなに変化が…‼️ びっくりしたけどこのホワイ",
+      "caption": "歯の黄ばみって高いお金払わないと、どうしようもないって思ってて絶望してたパパが、ホワイトニングシート使ってみたら、なんかだんだん元気出てきてて見てみたらこんなに変化が…‼️ びっくりしたけどこのホワイトニングシートまじで良さそう👀✨ #ホワイトニングシート #垢抜け #歯を白くする #歯を白くする方法 #おすすめ",
+      "author": "@user65314137039967",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 1415,
+      "sales": 2,
+      "gmv": 70,
+      "likes": 3,
+      "duration": 15,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@user65314137039967/video/7715716955084279060",
+      "cover": "7715716955084279060.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 426
     },
     {
       "id": "7717419591961562369",
@@ -7545,9 +9015,30 @@
       "isAd": true,
       "isAI": false,
       "url": "https://www.tiktok.com/@vell.tomog/video/7717419591961562369",
-      "cover": null,
+      "cover": "7717419591961562369.jpg",
       "observedDate": "2026-12-11",
-      "rank": 357
+      "rank": 427
+    },
+    {
+      "id": "7714587251862146311",
+      "region": "JP",
+      "title": "累計29,900個売れてるシーライクが神すぎる！飲み会で爆笑確定のきゅうり味をみんなで試したら楽しすぎて最高だった♡ #TikTokShopこれ買い #口臭ケア #デート準備 #ポーチの中身#飲み会",
+      "caption": "累計29,900個売れてるシーライクが神すぎる！飲み会で爆笑確定のきゅうり味をみんなで試したら楽しすぎて最高だった♡ #TikTokShopこれ買い #口臭ケア #デート準備 #ポーチの中身#飲み会",
+      "author": "@akane.oshi",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 1161,
+      "sales": 8,
+      "gmv": 18,
+      "likes": 0,
+      "duration": 15,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@akane.oshi/video/7714587251862146311",
+      "cover": "7714587251862146311.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 428
     },
     {
       "id": "7716250209444973845",
@@ -7568,7 +9059,7 @@
       "url": "https://www.tiktok.com/@da_osusume/video/7716250209444973845",
       "cover": "7716250209444973845.jpg",
       "observedDate": "2026-12-11",
-      "rank": 358
+      "rank": 429
     },
     {
       "id": "7717346552058006798",
@@ -7587,9 +9078,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@magicjohn.official/video/7717346552058006798",
-      "cover": null,
+      "cover": "7717346552058006798.jpg",
       "observedDate": "2026-12-11",
-      "rank": 359
+      "rank": 430
     },
     {
       "id": "7715596318537714975",
@@ -7608,9 +9099,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@iampuneetnanda/video/7715596318537714975",
-      "cover": null,
+      "cover": "7715596318537714975.jpg",
       "observedDate": "2026-12-11",
-      "rank": 360
+      "rank": 431
     },
     {
       "id": "7717240117504527646",
@@ -7629,9 +9120,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@kee.yaden/video/7717240117504527646",
-      "cover": null,
+      "cover": "7717240117504527646.jpg",
       "observedDate": "2026-12-11",
-      "rank": 361
+      "rank": 432
     },
     {
       "id": "7717475625249852685",
@@ -7650,9 +9141,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@samjeffhop/video/7717475625249852685",
-      "cover": null,
+      "cover": "7717475625249852685.jpg",
       "observedDate": "2026-12-11",
-      "rank": 362
+      "rank": 433
     },
     {
       "id": "7717348950365195551",
@@ -7671,9 +9162,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@magicjohn.official/video/7717348950365195551",
-      "cover": null,
+      "cover": "7717348950365195551.jpg",
       "observedDate": "2026-12-11",
-      "rank": 363
+      "rank": 434
     },
     {
       "id": "7717250116729490709",
@@ -7692,9 +9183,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@magicjohn.japan/video/7717250116729490709",
-      "cover": null,
+      "cover": "7717250116729490709.jpg",
       "observedDate": "2026-12-11",
-      "rank": 364
+      "rank": 435
     },
     {
       "id": "7715448621478579486",
@@ -7713,9 +9204,30 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@qiyanakec4k/video/7715448621478579486",
-      "cover": null,
+      "cover": "7715448621478579486.jpg",
       "observedDate": "2026-12-11",
-      "rank": 365
+      "rank": 436
+    },
+    {
+      "id": "7715701408858737928",
+      "region": "JP",
+      "title": "ाँतको सफाइ र मुखको ताजापनका लागि राम्रो टूथपेस्ट 🦷✨ दैनिक प्रयोग, सुन्दर मुस्कान! 😁❤️ #Toothpaste #O",
+      "caption": "ाँतको सफाइ र मुखको ताजापनका लागि राम्रो टूथपेस्ट 🦷✨ दैनिक प्रयोग, सुन्दर मुस्कान! 😁❤️ #Toothpaste #OralCare #DentalCare #TikTokShopJapan",
+      "author": "@shivansh.lamichha5",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 872,
+      "sales": 0,
+      "gmv": 0,
+      "likes": 32,
+      "duration": 22,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@shivansh.lamichha5/video/7715701408858737928",
+      "cover": "7715701408858737928.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 437
     },
     {
       "id": "7717247957598326030",
@@ -7734,9 +9246,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@prettycase258/video/7717247957598326030",
-      "cover": null,
+      "cover": "7717247957598326030.jpg",
       "observedDate": "2026-12-11",
-      "rank": 366
+      "rank": 438
     },
     {
       "id": "7717239216152825118",
@@ -7755,9 +9267,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@magicjohn_official.us1/video/7717239216152825118",
-      "cover": null,
+      "cover": "7717239216152825118.jpg",
       "observedDate": "2026-12-11",
-      "rank": 367
+      "rank": 439
     },
     {
       "id": "7717299171639692574",
@@ -7776,9 +9288,30 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@magicjohn_official.us3/video/7717299171639692574",
-      "cover": null,
+      "cover": "7717299171639692574.jpg",
       "observedDate": "2026-12-11",
-      "rank": 368
+      "rank": 440
+    },
+    {
+      "id": "7715695535037926664",
+      "region": "JP",
+      "title": "White Toothpaste#alloverjapan🇯🇵 #TikTokShop #fypシ゚viral #japan",
+      "caption": "White Toothpaste#alloverjapan🇯🇵 #TikTokShop #fypシ゚viral #japan",
+      "author": "@ashok_suja",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 850,
+      "sales": 2,
+      "gmv": 6,
+      "likes": 18,
+      "duration": 22,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@ashok_suja/video/7715695535037926664",
+      "cover": "7715695535037926664.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 441
     },
     {
       "id": "7717249119818976513",
@@ -7797,9 +9330,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@magicjohn.japan/video/7717249119818976513",
-      "cover": null,
+      "cover": "7717249119818976513.jpg",
       "observedDate": "2026-12-11",
-      "rank": 369
+      "rank": 442
     },
     {
       "id": "7716811994908593421",
@@ -7818,9 +9351,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@chubbycable_shop/video/7716811994908593421",
-      "cover": null,
+      "cover": "7716811994908593421.jpg",
       "observedDate": "2026-12-11",
-      "rank": 370
+      "rank": 443
     },
     {
       "id": "7717408801510444319",
@@ -7839,9 +9372,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@bananamilkgifts/video/7717408801510444319",
-      "cover": null,
+      "cover": "7717408801510444319.jpg",
       "observedDate": "2026-12-11",
-      "rank": 371
+      "rank": 444
     },
     {
       "id": "7717288330538372383",
@@ -7860,9 +9393,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@torrascharger/video/7717288330538372383",
-      "cover": null,
+      "cover": "7717288330538372383.jpg",
       "observedDate": "2026-12-11",
-      "rank": 372
+      "rank": 445
     },
     {
       "id": "7717346939968245023",
@@ -7881,9 +9414,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@magicjohn.official/video/7717346939968245023",
-      "cover": null,
+      "cover": "7717346939968245023.jpg",
       "observedDate": "2026-12-11",
-      "rank": 373
+      "rank": 446
     },
     {
       "id": "7717354197712243982",
@@ -7902,9 +9435,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@saved_bygrace18/video/7717354197712243982",
-      "cover": null,
+      "cover": "7717354197712243982.jpg",
       "observedDate": "2026-12-11",
-      "rank": 374
+      "rank": 447
     },
     {
       "id": "7717337944297655583",
@@ -7923,9 +9456,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@magicjohn.official/video/7717337944297655583",
-      "cover": null,
+      "cover": "7717337944297655583.jpg",
       "observedDate": "2026-12-11",
-      "rank": 375
+      "rank": 448
     },
     {
       "id": "7717362480367897869",
@@ -7944,9 +9477,30 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@theonlydestineemarie/video/7717362480367897869",
-      "cover": null,
+      "cover": "7717362480367897869.jpg",
       "observedDate": "2026-12-11",
-      "rank": 376
+      "rank": 449
+    },
+    {
+      "id": "7715741586251992327",
+      "region": "JP",
+      "title": "🪥✨ 【口臭対策×舌ケア】ルビー 舌磨きジェル 舌ブラシ付き 口臭ケア 口中浄化 重曹配合 保湿成分配合 低刺激 6つの無添加 日本製 #舌磨き #口臭ケア #口臭ケアグッズ #舌磨きジェル #口臭ケ",
+      "caption": "🪥✨ 【口臭対策×舌ケア】ルビー 舌磨きジェル 舌ブラシ付き 口臭ケア 口中浄化 重曹配合 保湿成分配合 低刺激 6つの無添加 日本製 #舌磨き #口臭ケア #口臭ケアグッズ #舌磨きジェル #口臭ケア",
+      "author": "@yy19603",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 757,
+      "sales": 0,
+      "gmv": 0,
+      "likes": 11,
+      "duration": 32,
+      "publishedDate": "2026-12-05",
+      "isAd": true,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@yy19603/video/7715741586251992327",
+      "cover": "7715741586251992327.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 450
     },
     {
       "id": "7717422674347068702",
@@ -7965,9 +9519,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@jjbrothers0809/video/7717422674347068702",
-      "cover": null,
+      "cover": "7717422674347068702.jpg",
       "observedDate": "2026-12-11",
-      "rank": 377
+      "rank": 451
     },
     {
       "id": "7717415220569853215",
@@ -7986,9 +9540,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@jas0nnandlal/video/7717415220569853215",
-      "cover": null,
+      "cover": "7717415220569853215.jpg",
       "observedDate": "2026-12-11",
-      "rank": 378
+      "rank": 452
     },
     {
       "id": "7717373818632719629",
@@ -8007,9 +9561,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@thechillesttguy/video/7717373818632719629",
-      "cover": null,
+      "cover": "7717373818632719629.jpg",
       "observedDate": "2026-12-11",
-      "rank": 379
+      "rank": 453
     },
     {
       "id": "7717245088501402911",
@@ -8028,9 +9582,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@windsprint6094/video/7717245088501402911",
-      "cover": null,
+      "cover": "7717245088501402911.jpg",
       "observedDate": "2026-12-11",
-      "rank": 380
+      "rank": 454
     },
     {
       "id": "7717275760435711263",
@@ -8049,9 +9603,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@cpmogura/video/7717275760435711263",
-      "cover": null,
+      "cover": "7717275760435711263.jpg",
       "observedDate": "2026-12-11",
-      "rank": 381
+      "rank": 455
     },
     {
       "id": "7717177997748473101",
@@ -8070,9 +9624,9 @@
       "isAd": true,
       "isAI": false,
       "url": "https://www.tiktok.com/@moosefindsss/video/7717177997748473101",
-      "cover": null,
+      "cover": "7717177997748473101.jpg",
       "observedDate": "2026-12-11",
-      "rank": 382
+      "rank": 456
     },
     {
       "id": "7717261936185920798",
@@ -8091,9 +9645,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@kisro.paoletta/video/7717261936185920798",
-      "cover": null,
+      "cover": "7717261936185920798.jpg",
       "observedDate": "2026-12-11",
-      "rank": 383
+      "rank": 457
     },
     {
       "id": "7715413760512363828",
@@ -8114,7 +9668,7 @@
       "url": "https://www.tiktok.com/@kamoc60/video/7715413760512363828",
       "cover": "7715413760512363828.jpg",
       "observedDate": "2026-12-11",
-      "rank": 384
+      "rank": 458
     },
     {
       "id": "7717499710780624159",
@@ -8133,9 +9687,9 @@
       "isAd": true,
       "isAI": false,
       "url": "https://www.tiktok.com/@yourbaes.wce/video/7717499710780624159",
-      "cover": null,
+      "cover": "7717499710780624159.jpg",
       "observedDate": "2026-12-11",
-      "rank": 385
+      "rank": 459
     },
     {
       "id": "7715730782458842369",
@@ -8156,7 +9710,7 @@
       "url": "https://www.tiktok.com/@akemi_dreams/video/7715730782458842369",
       "cover": "7715730782458842369.jpg",
       "observedDate": "2026-12-11",
-      "rank": 386
+      "rank": 460
     },
     {
       "id": "7717491582311697695",
@@ -8175,9 +9729,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@fiddlercreekgraphics/video/7717491582311697695",
-      "cover": null,
+      "cover": "7717491582311697695.jpg",
       "observedDate": "2026-12-11",
-      "rank": 387
+      "rank": 461
     },
     {
       "id": "7717404024726768926",
@@ -8196,9 +9750,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@jp_findss/video/7717404024726768926",
-      "cover": null,
+      "cover": "7717404024726768926.jpg",
       "observedDate": "2026-12-11",
-      "rank": 388
+      "rank": 462
     },
     {
       "id": "7717342130431118606",
@@ -8217,9 +9771,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@dr_gingers/video/7717342130431118606",
-      "cover": null,
+      "cover": "7717342130431118606.jpg",
       "observedDate": "2026-12-11",
-      "rank": 389
+      "rank": 463
     },
     {
       "id": "7717315189883997471",
@@ -8238,9 +9792,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@wowcaseiphone/video/7717315189883997471",
-      "cover": null,
+      "cover": "7717315189883997471.jpg",
       "observedDate": "2026-12-11",
-      "rank": 390
+      "rank": 464
     },
     {
       "id": "7717342117915413773",
@@ -8259,9 +9813,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@minabista6/video/7717342117915413773",
-      "cover": null,
+      "cover": "7717342117915413773.jpg",
       "observedDate": "2026-12-11",
-      "rank": 391
+      "rank": 465
     },
     {
       "id": "7717224285202386206",
@@ -8280,9 +9834,72 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@ecovox_us_sc6/video/7717224285202386206",
-      "cover": null,
+      "cover": "7717224285202386206.jpg",
       "observedDate": "2026-12-11",
-      "rank": 392
+      "rank": 466
+    },
+    {
+      "id": "7715699714083114258",
+      "region": "JP",
+      "title": "イノプロのホワイトニングシートがガチで人気なんだけど、使ってみた感想暴露しちゃいます…😭 #イノプロ #ホワイトニング #inoproホワイトニングシート #トクトクSALE #ブラックフライデー",
+      "caption": "イノプロのホワイトニングシートがガチで人気なんだけど、使ってみた感想暴露しちゃいます…😭 #イノプロ #ホワイトニング #inoproホワイトニングシート #トクトクSALE #ブラックフライデー",
+      "author": "@kitsune.chan",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 561,
+      "sales": 6,
+      "gmv": 358,
+      "likes": 3,
+      "duration": 30,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@kitsune.chan/video/7715699714083114258",
+      "cover": "7715699714083114258.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 467
+    },
+    {
+      "id": "7715644840809073928",
+      "region": "JP",
+      "title": "YIZOUYU フェイスクリーム：保湿・うるおい補給・鎮静・輝きアップ・くすみを改善（50g） ハロウィン##TOP",
+      "caption": "YIZOUYU フェイスクリーム：保湿・うるおい補給・鎮静・輝きアップ・くすみを改善（50g） ハロウィン##TOP",
+      "author": "@sirish75",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 490,
+      "sales": 0,
+      "gmv": 0,
+      "likes": 6,
+      "duration": 21,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@sirish75/video/7715644840809073928",
+      "cover": "7715644840809073928.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 468
+    },
+    {
+      "id": "7715723791187365141",
+      "region": "JP",
+      "title": "歯の黄ばみで悩んでる人に超おすすめ👀✨ ホワイトニングシートなんてどれも意味ないって思ったけど、INOPROは違った‼️ みんなも使ってみてね^ ^ #歯の黄ばみ #ホワイトニングシート #歯を白くす",
+      "caption": "歯の黄ばみで悩んでる人に超おすすめ👀✨ ホワイトニングシートなんてどれも意味ないって思ったけど、INOPROは違った‼️ みんなも使ってみてね^ ^ #歯の黄ばみ #ホワイトニングシート #歯を白くする方法 #歯を白くする #おすすめ",
+      "author": "@aoi.yasetaina",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 482,
+      "sales": 3,
+      "gmv": 174,
+      "likes": 3,
+      "duration": 15,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@aoi.yasetaina/video/7715723791187365141",
+      "cover": "7715723791187365141.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 469
     },
     {
       "id": "7717238358962965774",
@@ -8301,9 +9918,72 @@
       "isAd": true,
       "isAI": false,
       "url": "https://www.tiktok.com/@user8149416304281/video/7717238358962965774",
-      "cover": null,
+      "cover": "7717238358962965774.jpg",
       "observedDate": "2026-12-11",
-      "rank": 393
+      "rank": 470
+    },
+    {
+      "id": "7715699228491713800",
+      "region": "JP",
+      "title": "ホワイトニングシートって今バズりまくってるけど、効果あるの？ってコメントきたから暴露します❤️🔥 #inoproホワイトニングシート #ホワイトニング #イノプロ #ブラックフライデー #トクトクSA",
+      "caption": "ホワイトニングシートって今バズりまくってるけど、効果あるの？ってコメントきたから暴露します❤️🔥 #inoproホワイトニングシート #ホワイトニング #イノプロ #ブラックフライデー #トクトクSALE",
+      "author": "@koreaeyes",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 437,
+      "sales": 5,
+      "gmv": 302,
+      "likes": 3,
+      "duration": 30,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@koreaeyes/video/7715699228491713800",
+      "cover": "7715699228491713800.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 471
+    },
+    {
+      "id": "7715647070513794322",
+      "region": "JP",
+      "title": "INOPRO 試してみて‼️ #inopro #ホワイトニング #歯の黄ばみ #ホワイトニングシート #tiktokショップ",
+      "caption": "INOPRO 試してみて‼️ #inopro #ホワイトニング #歯の黄ばみ #ホワイトニングシート #tiktokショップ",
+      "author": "@0101ken1",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 417,
+      "sales": 3,
+      "gmv": 174,
+      "likes": 0,
+      "duration": 18,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@0101ken1/video/7715647070513794322",
+      "cover": "7715647070513794322.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 472
+    },
+    {
+      "id": "7715719825560997126",
+      "region": "JP",
+      "title": "ハミガキ その白さ、反則級。 WHITH WHITE(フィス ホワイト) ホワイトニングハミガキ たっぷり120g×2本セット ［医薬部外品] 薬用歯磨き 低刺激 ハーブミント風味 デンタルケアキット",
+      "caption": "ハミガキ その白さ、反則級。 WHITH WHITE(フィス ホワイト) ホワイトニングハミガキ たっぷり120g×2本セット ［医薬部外品] 薬用歯磨き 低刺激 ハーブミント風味 デンタルケアキット 口臭ケア 日本製 #歯磨き粉 #ホワイトニング",
+      "author": "@kee9747",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 367,
+      "sales": 2,
+      "gmv": 51,
+      "likes": 2,
+      "duration": 20,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@kee9747/video/7715719825560997126",
+      "cover": "7715719825560997126.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 473
     },
     {
       "id": "7717532043214703890",
@@ -8322,9 +10002,51 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@sona54713/video/7717532043214703890",
-      "cover": null,
+      "cover": "7717532043214703890.jpg",
       "observedDate": "2026-12-11",
-      "rank": 394
+      "rank": 474
+    },
+    {
+      "id": "7715714810645646612",
+      "region": "JP",
+      "title": "ついに再販した‼️ 今かなりバズってるINOPROのホワイトニングシートが数量限定で復活✨ 売り切れる前に左下からチェックしてみて✅ #inopro #イノプロ #ホワイトニングシート #ホワイトニン",
+      "caption": "ついに再販した‼️ 今かなりバズってるINOPROのホワイトニングシートが数量限定で復活✨ 売り切れる前に左下からチェックしてみて✅ #inopro #イノプロ #ホワイトニングシート #ホワイトニング #歯の黄ばみ",
+      "author": "@mote.otokomigakii",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 344,
+      "sales": 3,
+      "gmv": 184,
+      "likes": 1,
+      "duration": 28,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@mote.otokomigakii/video/7715714810645646612",
+      "cover": null,
+      "observedDate": "2026-12-12",
+      "rank": 475
+    },
+    {
+      "id": "7715791123377147144",
+      "region": "JP",
+      "title": "毎日のオーラルケアにプラスしたい🦷✨ The Breath Co. オーラルリンス 💙 大容量1Lのマウスウォッシュ！ ✔️ ノンアルコール処方 ✔️ マイルドミント＆アイシーミント ✔️ 低刺激タイ",
+      "caption": "毎日のオーラルケアにプラスしたい🦷✨ The Breath Co. オーラルリンス 💙 大容量1Lのマウスウォッシュ！ ✔️ ノンアルコール処方 ✔️ マイルドミント＆アイシーミント ✔️ 低刺激タイプ ✔️ グルテンフリー ✔️ 毎日のオーラルケアにぴったり 刺激が強いマウスウォッシュが苦手な方にも注目してほしいアイテム♡ 毎日のケアをもっと快適にしたい方はチェックしてみてね！🫧 #TheBreathCo #ブレスコ #マウスウォッシュ #オーラルケア #口臭ケア",
+      "author": "@tiktokshopjapan1",
+      "category": "oral",
+      "categoryLabel": "鼻腔与口腔护理",
+      "views": 303,
+      "sales": 3,
+      "gmv": 62,
+      "likes": 0,
+      "duration": 23,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@tiktokshopjapan1/video/7715791123377147144",
+      "cover": "7715791123377147144.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 476
     },
     {
       "id": "7717563104938216722",
@@ -8343,9 +10065,30 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@sona54713/video/7717563104938216722",
-      "cover": null,
+      "cover": "7717563104938216722.jpg",
       "observedDate": "2026-12-11",
-      "rank": 395
+      "rank": 477
+    },
+    {
+      "id": "7715658768855338248",
+      "region": "JP",
+      "title": "#防災グッズ #充電器 #ソーラー #MINASA",
+      "caption": "#防災グッズ #充電器 #ソーラー #MINASA",
+      "author": "@chao.ma.ma",
+      "category": "power",
+      "categoryLabel": "通用数码配件",
+      "views": 137,
+      "sales": 0,
+      "gmv": 0,
+      "likes": 1,
+      "duration": 32,
+      "publishedDate": "2026-12-05",
+      "isAd": false,
+      "isAI": false,
+      "url": "https://www.tiktok.com/@chao.ma.ma/video/7715658768855338248",
+      "cover": "7715658768855338248.jpg",
+      "observedDate": "2026-12-12",
+      "rank": 478
     },
     {
       "id": "7717514675449072902",
@@ -8364,9 +10107,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@negitorodon2/video/7717514675449072902",
-      "cover": null,
+      "cover": "7717514675449072902.jpg",
       "observedDate": "2026-12-11",
-      "rank": 396
+      "rank": 479
     },
     {
       "id": "7717566234023185716",
@@ -8385,9 +10128,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@kalpanadipesh/video/7717566234023185716",
-      "cover": null,
+      "cover": "7717566234023185716.jpg",
       "observedDate": "2026-12-11",
-      "rank": 397
+      "rank": 480
     },
     {
       "id": "7717320620530208008",
@@ -8406,9 +10149,9 @@
       "isAd": true,
       "isAI": false,
       "url": "https://www.tiktok.com/@ranko_kurashi/video/7717320620530208008",
-      "cover": null,
+      "cover": "7717320620530208008.jpg",
       "observedDate": "2026-12-11",
-      "rank": 398
+      "rank": 481
     },
     {
       "id": "7717536839363497217",
@@ -8427,9 +10170,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@bistakaji12345/video/7717536839363497217",
-      "cover": null,
+      "cover": "7717536839363497217.jpg",
       "observedDate": "2026-12-11",
-      "rank": 399
+      "rank": 482
     },
     {
       "id": "7717501445917920543",
@@ -8448,9 +10191,9 @@
       "isAd": true,
       "isAI": false,
       "url": "https://www.tiktok.com/@no_niche_babe/video/7717501445917920543",
-      "cover": null,
+      "cover": "7717501445917920543.jpg",
       "observedDate": "2026-12-11",
-      "rank": 400
+      "rank": 483
     },
     {
       "id": "7717584873870986514",
@@ -8469,9 +10212,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@koreaeyes/video/7717584873870986514",
-      "cover": null,
+      "cover": "7717584873870986514.jpg",
       "observedDate": "2026-12-11",
-      "rank": 401
+      "rank": 484
     },
     {
       "id": "7717226387978882335",
@@ -8490,9 +10233,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@user8880129072551/video/7717226387978882335",
-      "cover": null,
+      "cover": "7717226387978882335.jpg",
       "observedDate": "2026-12-11",
-      "rank": 402
+      "rank": 485
     },
     {
       "id": "7717227753690418462",
@@ -8511,9 +10254,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@ecovoxwifi_official/video/7717227753690418462",
-      "cover": null,
+      "cover": "7717227753690418462.jpg",
       "observedDate": "2026-12-11",
-      "rank": 403
+      "rank": 486
     },
     {
       "id": "7717178892771020045",
@@ -8532,9 +10275,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@baileessecrets/video/7717178892771020045",
-      "cover": null,
+      "cover": "7717178892771020045.jpg",
       "observedDate": "2026-12-11",
-      "rank": 404
+      "rank": 487
     },
     {
       "id": "7717334723240086797",
@@ -8553,9 +10296,9 @@
       "isAd": false,
       "isAI": true,
       "url": "https://www.tiktok.com/@erick_095/video/7717334723240086797",
-      "cover": null,
+      "cover": "7717334723240086797.jpg",
       "observedDate": "2026-12-11",
-      "rank": 405
+      "rank": 488
     },
     {
       "id": "7717383364340174094",
@@ -8574,9 +10317,9 @@
       "isAd": true,
       "isAI": false,
       "url": "https://www.tiktok.com/@kroks.and.socks.o/video/7717383364340174094",
-      "cover": null,
+      "cover": "7717383364340174094.jpg",
       "observedDate": "2026-12-11",
-      "rank": 406
+      "rank": 489
     },
     {
       "id": "7717508732715846943",
@@ -8595,9 +10338,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@backcountrystone/video/7717508732715846943",
-      "cover": null,
+      "cover": "7717508732715846943.jpg",
       "observedDate": "2026-12-11",
-      "rank": 407
+      "rank": 490
     },
     {
       "id": "7717243280974482702",
@@ -8616,9 +10359,9 @@
       "isAd": false,
       "isAI": false,
       "url": "https://www.tiktok.com/@safring_us/video/7717243280974482702",
-      "cover": null,
+      "cover": "7717243280974482702.jpg",
       "observedDate": "2026-12-11",
-      "rank": 408
+      "rank": 491
     }
   ]
 }
