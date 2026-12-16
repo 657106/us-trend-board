@@ -3,45 +3,30 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f6fa">
-  <meta name="description" content="浏览 CreatOK 美区带货爆款，按商品类目查找视频、播放量、销量和 GMV。">
+  <meta name="theme-color" content="#f5f5f7">
+  <meta name="description" content="浏览 CreatOK 美日两站带货爆款，按商品类目查找视频、播放量、销量和 GMV。">
   <title>带货爆款库 · 爆款趋势</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="board.js" type="module"></script>
+  <link rel="stylesheet" href="styles.css?v=1216b">
+  <script src="board.js?v=1216b" type="module"></script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap header-inner">
-      <a class="brand" href="./"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>爆款趋势</a>
+      <a class="brand" href="./"><span class="mark" aria-hidden="true"><i></i><i></i><i></i></span>TikTok Shop · 爆款趋势</a><time id="snapshot-date"></time>
     </div>
   </header>
 
   <main class="wrap">
     <section class="hero" aria-labelledby="board-title">
       <div class="hero-copy">
-        <p class="market"><span class="market-badge">US</span> TikTok Shop 美国站</p>
-        <h1 id="board-title">带货爆款库</h1>
-        <p class="date-range"><time id="published-window">—</time> <span>香港时间 · 累计作品发布范围</span> <time id="snapshot-date"></time></p>
+        <span class="signal" aria-hidden="true"><i></i><i></i><i></i></span><h1 id="board-title">带货爆款库</h1><div class="markets" role="group" aria-label="TikTok Shop 市场"><button data-region="US" aria-pressed="true">美国站</button><button data-region="JP" aria-pressed="false">日本站</button></div>
+        <p class="date-range"><time id="published-window">—</time> <span>作品发布日期 · 香港时间</span></p>
       </div>
       <dl class="summary" aria-label="收录作品合计">
         <div><dt>总播放量</dt><dd id="total-views">—</dd></div>
         <div><dt>总销量</dt><dd id="total-sales">—</dd></div>
         <div><dt>总 GMV</dt><dd id="total-gmv">—</dd></div>
       </dl>
-    </section>
-
-    <section class="category-panel" aria-labelledby="category-title">
-      <h2 id="category-title">商品类目</h2>
-      <div class="trend-filters" id="trend-filters">
-        <label>市场 <select id="market"><option value="US">美国</option><option value="JP">日本</option></select></label>
-        <label>商品分类 <select id="categories"></select></label>
-        <label>时长 <select id="duration-filter"><option value="all">全部</option><option value="short">30 秒及以内</option><option value="medium">31–60 秒</option><option value="long">60 秒以上</option></select></label>
-        <label>播放量 <select id="view-filter"><option value="0">全部</option><option value="10000">1 万以上</option><option value="100000">10 万以上</option><option value="1000000">100 万以上</option></select></label>
-        <label>推广方式 <select id="promotion-filter"><option value="all">全部</option><option value="true">广告</option><option value="false">非广告</option></select></label>
-        <label>内容来源 <select id="source-filter"><option value="all">全部</option><option value="true">AI</option><option value="false">非 AI</option></select></label>
-        <label>发布日期起 <input type="date" id="date-from"></label>
-        <label>发布日期止 <input type="date" id="date-through"></label>
-      </div>
     </section>
 
     <section class="results" aria-labelledby="results-title">
@@ -63,6 +48,18 @@
           </div>
         </div>
       </div>
+      <details class="category-panel">
+        <summary>筛选条件</summary>
+        <div class="trend-filters" id="trend-filters">
+        <label>商品分类 <select id="categories"></select></label>
+        <label>时长 <select id="duration-filter"><option value="all">全部</option><option value="short">30 秒及以内</option><option value="medium">31–60 秒</option><option value="long">60 秒以上</option></select></label>
+        <label>播放量 <select id="view-filter"><option value="0">全部</option><option value="10000">1 万以上</option><option value="100000">10 万以上</option><option value="1000000">100 万以上</option></select></label>
+        <label>推广方式 <select id="promotion-filter"><option value="all">全部</option><option value="true">广告</option><option value="false">非广告</option></select></label>
+        <label>内容来源 <select id="source-filter"><option value="all">全部</option><option value="true">AI</option><option value="false">非 AI</option></select></label>
+        <label>发布日期起 <input type="date" id="date-from"></label>
+        <label>发布日期止 <input type="date" id="date-through"></label>
+      </div>
+      </details>
       <div id="cards" class="cards"></div>
       <p id="empty" class="state" hidden>没有匹配的视频，试试其他关键词。</p>
       <p id="failure" class="state" hidden>榜单加载失败。请刷新网页重试。</p>

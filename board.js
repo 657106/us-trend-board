@@ -211,15 +211,19 @@ try {
   }
   renderCategories();
   renderSummary();
-  document.querySelector("#trend-filters").addEventListener("change", (event) => {
-    if (event.target.id === "market") {
-      market = event.target.value;
-      const banner = document.querySelector(".market");
-      banner.querySelector(".market-badge").textContent = market;
-      banner.lastChild.textContent = market === "JP" ? " TikTok Shop 日本站" : " TikTok Shop 美国站";
+  document.querySelectorAll("[data-region]").forEach(button => {
+    button.addEventListener("click", () => {
+      if (market === button.dataset.region) return;
+      market = button.dataset.region;
+      document.querySelectorAll("[data-region]").forEach(item =>
+        item.setAttribute("aria-pressed", String(item === button)));
       renderCategories();
       renderSummary();
-    }
+      page = 1;
+      render();
+    });
+  });
+  document.querySelector("#trend-filters").addEventListener("change", () => {
     page = 1;
     render();
   });
