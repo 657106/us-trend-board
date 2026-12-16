@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#f5f5f7">
   <title>带货爆款库 · 爆款趋势</title>
-  <link rel="stylesheet" href="styles.css?v=1216b">
-  <script src="board.js?v=1216c" type="module"></script>
+  <link rel="stylesheet" href="styles.css?v=1216types">
+  <script src="board.js?v=1216types" type="module"></script>
 </head>
 <body>
   <header class="site-header">
@@ -51,6 +51,14 @@
         <summary>筛选条件</summary>
         <div class="trend-filters" id="trend-filters">
         <label>商品分类 <select id="categories"></select></label>
+        <label>爆款类型 <select id="type-filter">
+          <option value="all">全部类型</option>
+          <option value="new">新晋爆款</option>
+          <option value="growth">持续增长</option>
+          <option value="commerce">带货爆款</option>
+          <option value="conversion">高转化视频</option>
+          <option value="evergreen">长青爆款</option>
+        </select></label>
         <label>时长 <select id="duration-filter"><option value="all">全部</option><option value="short">30 秒及以内</option><option value="medium">31–60 秒</option><option value="long">60 秒以上</option></select></label>
         <label>播放量 <select id="view-filter"><option value="0">全部</option><option value="10000">1 万以上</option><option value="100000">10 万以上</option><option value="1000000">100 万以上</option></select></label>
         <label>推广方式 <select id="promotion-filter"><option value="all">全部</option><option value="true">广告</option><option value="false">非广告</option></select></label>
@@ -59,8 +67,9 @@
         <label>发布日期止 <input type="date" id="date-through"></label>
       </div>
       </details>
+      <p id="type-note" hidden aria-live="polite"></p>
       <div id="cards" class="cards"></div>
-      <p id="empty" class="state" hidden>没有匹配的视频，试试其他关键词。</p>
+      <p id="empty" class="state" hidden>没有匹配的视频，试试其他筛选条件。</p>
       <p id="failure" class="state" hidden>榜单加载失败。请刷新网页重试。</p>
       <nav id="pagination" class="pagination" aria-label="视频分页" hidden>
         <button type="button" id="prev-page">上一页</button>

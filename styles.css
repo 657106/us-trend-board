@@ -62,7 +62,7 @@ h1{font:600 56px/60px var(--taste-sans);letter-spacing:-.005em;margin:15px 0 18p
 .summary dt { font-size:13px; color:var(--muted) }
 .summary dd { margin:0; font-size:clamp(16px,4.8vw,28px); font-weight:600; letter-spacing:.007em }
 .category-panel { margin-top:22px }
-.trend-filters { display:grid; grid-template-columns:1.65fr 1.1fr 1fr .85fr .85fr 1.25fr 1.25fr; gap:12px }
+.trend-filters { display:grid; grid-template-columns:1.65fr 1.15fr 1.1fr 1fr .85fr .85fr 1.25fr 1.25fr; gap:12px }
 .trend-filters label { min-width:0; color:var(--muted); font-size:13px }
 .trend-filters :is(input,select) { display:block; width:100%; min-width:0; height:40px; background:white; border:1px solid var(--line); border-radius:12px; padding:0 9px; font:inherit; color:var(--ink); margin-top:6px }
 .trend-filters :is(input,select):hover { border-color:var(--accent) }
@@ -216,3 +216,5 @@ h1{font:600 56px/60px var(--taste-sans);letter-spacing:-.005em;margin:15px 0 18p
  .summary{margin-top:16px}
  .brand{gap:6px}
 }
+
+#type-note {font-size:13px;color:var(--muted);line-height:1.5;margin:6px 0 14px}

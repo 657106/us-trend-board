@@ -39,7 +39,53 @@ const usCategories = [
 const selected = (id) => document.querySelector("#" + id).value;
 const marketRows = () => entries.filter((row) => (row.region || "US") === market);
 
+// Compare like markets. A new observation must be present for any growth label.
+function classifyVideos(rows, date) {
+  const days = (end, start) => (Date.parse(end) - Date.parse(start)) / 86400000;
+  for (const region of ["US", "JP"]) {
+    const group = rows.filter(r => r.region === region);
+    const percentile = (values, p) => {
+      const sorted = values.filter(Number.isFinite).sort((a,b) => a-b);
+      return sorted[Math.ceil(sorted.length * p)-1] ?? Infinity;
+    };
+    const cutoff = key => percentile(group.map(r => r[key]), .9);
+    const sales = cutoff("sales"), gmv = cutoff("gmv");
+    const eligible = r => r.views >= 1000 && r.sales >= 5;
+    const rate = r => r.sales / r.views;
+    const conversion = percentile(group.filter(eligible).map(rate), .9);
+    const daily = r => r.views / Math.max(1, days(r.observedDate, r.publishedDate));
+    const speed = percentile(group.filter(r => r.views > 0 && days(r.observedDate,r.publishedDate) >= 1).map(daily), .9);
+    const delta = (r, key) => {
+      const prev = r.previousMetrics;
+      if (r.observedDate !== date || !prev || days(date,prev.date) !== 1 ||
+          !Number.isFinite(prev[key]) || !Number.isFinite(r[key])) return null;
+      return r[key] - prev[key];
+    };
+    const gains = group.map(r => delta(r,"views")).filter(v => v > 0);
+    const growth = Math.max(1000, percentile(gains,.8));
+    for (const r of group) {
+      const age = days(date,r.publishedDate);
+      const gain = delta(r,"views");
+      r.types = [];
+      if (age >= 1 && age <= 2 && r.observedDate === date && daily(r) >= speed) r.types.push("new");
+      if (gain >= growth) r.types.push("growth");
+      if ((r.sales > 0 && r.sales >= sales) || (r.gmv > 0 && r.gmv >= gmv)) r.types.push("commerce");
+      if (eligible(r) && rate(r) >= conversion) r.types.push("conversion");
+      if (age >= 14 && (gain >= 1000 || delta(r,"sales") >= 3)) r.types.push("evergreen");
+    }
+  }
+}
+
+const typeNotes = {
+  new: "新晋爆款 · 近两个完整自然日发布，按发布天数估算的日均播放进入本站前 10%。",
+  growth: "持续增长 · 连续两天都有采样，新增播放至少 1,000，且位于本站正增长样本前 20%。",
+  commerce: "带货爆款 · 累计销量或 GMV 进入本站前 10%，按最近一次采样统计。",
+  conversion: "高转化视频 · 至少 1,000 播放、5 件销量，销量与播放量之比进入本站合格样本前 10%。仅供估算。",
+  evergreen: "长青爆款 · 发布满 14 天，连续两天采样新增至少 1,000 播放或 3 件销量。"
+};
 function matchesFilters(row) {
+  const type = selected("type-filter");
+  if (type !== "all" && !row.types.includes(type)) return false;
   const duration = selected("duration-filter");
   if (duration !== "all") {
     if (!Number.isFinite(row.duration)) return false;
@@ -132,6 +178,13 @@ function makeCard(row, position) {
 
 function render() {
   const query = search.value.trim().toLowerCase();
+  const type = selected("type-filter");
+  const note = document.querySelector("#type-note");
+  note.hidden = type === "all";
+  note.textContent = typeNotes[type] || "";
+  empty.textContent = type !== "all" && !marketRows().some(r => r.types.includes(type))
+    ? "本站暂无符合条件的样本，等待后续采样。"
+    : "没有匹配的视频，试试其他筛选条件。";
   const category = categoryGroup.value;
   const group = category.startsWith("group:") ? (groups[category.slice(6)] || []) : null;
   const visible = marketRows()
@@ -200,6 +253,7 @@ try {
   if (!response.ok) throw new Error(`Unable to load trends (${response.status})`);
   const snapshot = await response.json();
   ({ items: entries, categories } = snapshot);
+  classifyVideos(entries, snapshot.snapshotDate);
   const from = snapshot.publishedFrom.replaceAll("-", ".");
   const through = snapshot.publishedThrough.slice(5).replaceAll("-", ".");
   document.querySelector("#published-window").textContent = `${from} – ${through}`;
