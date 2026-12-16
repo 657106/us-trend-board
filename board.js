@@ -29,7 +29,7 @@ const groups = {
   "箱包": ["bag-accessories", "bag"],
   "时尚配件": ["fashion"],
 };
-const creatokUsCategories = [
+const usCategories = [
   "手机与数码", "美妆个护", "女装与女士内衣", "男装与男士内衣", "居家日用", "时尚配件",
   "穆斯林时尚", "箱包", "鞋靴", "母婴用品", "厨房用品", "运动与户外", "食品饮料",
   "电脑办公", "玩具和爱好", "儿童时尚", "汽车与摩托车", "宠物用品", "家电",
@@ -157,7 +157,7 @@ function renderCategories() {
   for (const row of rows) counts.set(row.category, 1 + (counts.get(row.category) || 0));
   categoryGroup.replaceChildren(new Option(`全部分类（${rows.length}）`, "all"));
   const grouped = new Set();
-  for (const label of market === "US" ? creatokUsCategories : Object.keys(groups)) {
+  for (const label of market === "US" ? usCategories : Object.keys(groups)) {
     const keys = groups[label] || [];
     const current = categories.filter((c) => keys.includes(c.key) && counts.has(c.key));
     if (!current.length) {
