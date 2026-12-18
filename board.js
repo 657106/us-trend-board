@@ -23,8 +23,8 @@ let categories = [];
 let order = "views";
 let market = "US";
 const groups = {
-  "手机与数码": ["phone-case", "mobile", "power", "tablet"],
-  "美妆个护": ["oral", "care"],
+  "手机与数码": ["phone-case", "mobile", "power", "tablet", "audio"],
+  "美妆个护": ["oral", "care", "beauty"],
   "汽车与摩托车": ["car-interior", "car-electronics"],
   "箱包": ["bag-accessories", "bag"],
   "时尚配件": ["fashion"],
@@ -213,6 +213,12 @@ function renderCategories() {
   for (const label of market === "US" ? usCategories : Object.keys(groups)) {
     const keys = groups[label] || [];
     const current = categories.filter((c) => keys.includes(c.key) && counts.has(c.key));
+    const direct = categories.find(c => c.label === label && counts.has(c.key));
+    if (!current.length && direct) {
+      categoryGroup.append(new Option(label + "（" + counts.get(direct.key) + "）", direct.key));
+      grouped.add(direct.key);
+      continue;
+    }
     if (!current.length) {
       if (market === "US") categoryGroup.append(new Option(`${label}（0）`, "group:" + label));
       continue;
