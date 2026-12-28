@@ -23,7 +23,7 @@ let categories = [];
 let order = "views";
 let market = "US";
 const groups = {
-  "手机与数码": ["phone-case", "mobile", "power", "tablet", "audio"],
+  "手机与数码": ["phone-case", "mobile", "local-case", "local-bank", "power", "tablet", "audio"],
   "美妆个护": ["oral", "care", "beauty"],
   "汽车与摩托车": ["car-interior", "car-electronics"],
   "箱包": ["bag-accessories", "bag"],
@@ -83,7 +83,9 @@ const typeNotes = {
   conversion: "高转化视频 · 至少 1,000 播放、5 件销量，销量与播放量之比进入本站合格样本前 10%。仅供估算。",
   evergreen: "长青爆款 · 发布满 14 天，连续两天采样新增至少 1,000 播放或 3 件销量。"
 };
+let scope, localNote;
 function matchesFilters(row) {
+  if (scope && scope.value !== "all" && (scope.value === "local") !== !!row.local) return false;
   const type = selected("type-filter");
   if (type !== "all" && !row.types.includes(type)) return false;
   const duration = selected("duration-filter");
@@ -145,6 +147,16 @@ function makeCard(row, position) {
   }
   card.querySelector(".rank").textContent = `#${row.rank}`;
   card.querySelector(".rank").title = "全部作品中的播放量排名";
+  if (row.local) {
+    const rank = card.querySelector(".rank");
+    rank.textContent = "本机 · 7天";
+    rank.title = "近 7 天榜单快照 · " + row.observedDate;
+    fallback.style.whiteSpace = "pre-line";
+    fallback.style.lineHeight = "1.7";
+    fallback.textContent = [row.format + " · " + row.observedDate,
+      "粉丝 " + compact(row.followers) + " · 评论 " + compact(row.comments),
+      "转化 " + row.cvr + " · 互动 " + row.engagement, "在 TikTok 查看原片 ↗"].join("\n");
+  }
   const duration = card.querySelector(".duration");
   const formattedDuration = formatDuration(row.duration);
   if (formattedDuration) duration.textContent = formattedDuration;
@@ -238,8 +250,12 @@ function renderCategories() {
 }
 
 function renderSummary() {
+  if (scope) {
+    const n = marketRows().filter(r => r.local).length;
+    scope.options[1].textContent = "本机补充（" + n + "）";
+  }
   for (const field of ["views", "sales", "gmv"]) {
-    const values = marketRows().map((row) => row[field]).filter(Number.isFinite);
+    const values = marketRows().filter(r => !r.local).map((row) => row[field]).filter(Number.isFinite);
     const sum = values.reduce((total, value) => total + value, 0);
     const exact = (field === "gmv" && market === "US" ? money : number).format(sum);
     const node = document.querySelector(`#total-${field}`);
@@ -260,6 +276,37 @@ try {
   const snapshot = await response.json();
   ({ items: entries, categories } = snapshot);
   classifyVideos(entries, snapshot.snapshotDate);
+  // Keep rolling-window observations separate from public totals and percentiles.
+  try {
+    const packed = localStorage.getItem("us-trend-board.local.v1");
+    if (packed) {
+      const bytes = Uint8Array.from(atob(packed), c => c.charCodeAt(0));
+      const stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+      const rows = await new Response(stream).json();
+      const known = new Set(entries.map(r => r.id));
+      const extras = [];
+      for (const r of rows) {
+        if (known.has(r.id) || !["US","JP"].includes(r.region) ||
+          !/^https:\/\/www\.tiktok\.com\/@[^/]+\/(video|photo)\/\d+$/.test(r.url) ||
+          r.url.split("/").pop() !== r.id) continue;
+        known.add(r.id);
+        extras.push({...r, local:true, cover:null, isAd:null, types:[], rank:entries.length+extras.length+1});
+      }
+      if (extras.length) {
+        entries.push(...extras);
+        categories.push({key:"local-case",label:"手机壳、贴膜及贴纸"},{key:"local-bank",label:"充电宝"});
+        localNote = document.createElement("label");
+        localNote.style.cssText = "display:flex;align-items:center;flex-wrap:wrap;gap:10px;font-size:13px;color:inherit;margin:0 0 16px;line-height:1.6";
+        scope = document.createElement("select");
+        scope.setAttribute("aria-label","数据范围");
+        scope.style.cssText = "font:inherit;color:inherit;background:transparent;border:1px solid #9299af;border-radius:8px;padding:6px";
+        scope.append(new Option("全部作品","all"),new Option("本机补充","local"),new Option("公开库","public"));
+        scope.onchange = () => { page=1; render(); };
+        localNote.append(scope,"本机补充为近 7 天榜单快照，参与列表排序。顶部合计和爆款类型仅统计公开库。");
+        document.querySelector(".toolbar").before(localNote);
+      }
+    }
+  } catch (err) { console.warn("本机补充未载入", err); }
   const from = snapshot.publishedFrom.replaceAll("-", ".");
   const through = snapshot.publishedThrough.slice(5).replaceAll("-", ".");
   document.querySelector("#published-window").textContent = `${from} – ${through}`;
