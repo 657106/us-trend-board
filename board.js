@@ -125,6 +125,27 @@ function addMetric(card, field, value) {
   node.setAttribute("aria-label", exact);
 }
 
+// Read only the visible cards from this browser's optional thumbnail store.
+let thumbnailDB;
+async function showLocalCover(id, image, fallback) {
+  try {
+    thumbnailDB ??= new Promise((resolve, reject) => {
+      const open = indexedDB.open("us-trend-board.thumbs.v1", 1);
+      open.onupgradeneeded = () => open.result.createObjectStore("jpg");
+      open.onsuccess = () => resolve(open.result);
+      open.onerror = () => reject(open.error);
+    });
+    const db = await thumbnailDB;
+    const request = db.transaction("jpg").objectStore("jpg").get(id);
+    request.onsuccess = () => {
+      const src = request.result;
+      if (!image.isConnected || typeof src !== "string" || !src.startsWith("data:image/jpeg;base64,")) return;
+      image.onload = () => { image.hidden = false; fallback.hidden = true; };
+      image.src = src;
+    };
+  } catch { /* Keep the original link when local storage is unavailable. */ }
+}
+
 function makeCard(row, position) {
   const card = template.content.firstElementChild.cloneNode(true);
   card.dataset.rank = row.rank;
@@ -151,11 +172,16 @@ function makeCard(row, position) {
     const rank = card.querySelector(".rank");
     rank.textContent = "本机 · 7天";
     rank.title = "近 7 天榜单快照 · " + row.observedDate;
-    fallback.style.whiteSpace = "pre-line";
-    fallback.style.lineHeight = "1.7";
-    fallback.textContent = [row.format + " · " + row.observedDate,
-      "粉丝 " + compact(row.followers) + " · 评论 " + compact(row.comments),
-      "转化 " + row.cvr + " · 互动 " + row.engagement, "在 TikTok 查看原片 ↗"].join("\n");
+    fallback.textContent = "在 TikTok 查看原片 ↗";
+    showLocalCover(row.id, image, fallback);
+    const stats = document.createElement("p");
+    stats.className = "creator";
+    stats.style.lineHeight = "1.6";
+    stats.style.whiteSpace = "pre-line";
+    stats.textContent = "粉丝 " + compact(row.followers) + " · 评论 " + compact(row.comments)
+      + "\n转化 " + row.cvr + " · 互动 " + row.engagement;
+    card.querySelector(".metrics").after(stats);
+    card.querySelector(".video-date").append(" · " + row.format);
   }
   const duration = card.querySelector(".duration");
   const formattedDuration = formatDuration(row.duration);
